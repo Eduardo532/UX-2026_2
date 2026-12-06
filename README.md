@@ -16,6 +16,7 @@
    - [3.2 UX Personas](#32-ux-personas)
    - [3.3 Benchmark Analysis](#33-benchmark-analysis)
    - [3.4 Customer Journey Map](#34-customer-journey-map)
+   - [3.5 Wireframes](#35-wireframes)
 - [Repository Contents](#repository-contents)
   - [Folder Breakdown](#folder-breakdown)
 <!--
@@ -209,6 +210,39 @@ The journey has four stages and eleven actions, each paired with an emotion on a
 
 ---
 
+### 3.5 Wireframes
+
+The wireframes were designed in Figma and translate the strategy into seven mobile screens for shelter volunteers. The interface is written in Spanish, the language of its users.
+
+🔗 [Wireframes in Figma](https://www.figma.com/design/Dz2on0puOLTvwFHMIQcPQh/Wireframes-%E2%80%93-Registro-y-reencuentro-en-albergues?node-id=5-372&t=MwqZnuO3vGndo0zM-0)
+
+#### Screens
+
+Select an image to open it at full size.
+
+| # | Screen | Purpose | Wireframe |
+|---|---|---|---|
+| 01 | **Home** | Shelter dashboard with the two critical actions on top, offline status, today's figures and pending shift tasks. | <a href="Tareas/wireframes/01%20%C2%B7%20Inicio.png"><img src="Tareas/wireframes/01%20%C2%B7%20Inicio.png" alt="Home wireframe" width="220"></a> |
+| 02 | **Register: basic data** | Step 1 of 3: guided family-group intake with minimum fields and a "looking for a relative" flag; minors are protected by default. | <a href="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png"><img src="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png" alt="Register: basic data wireframe" width="220"></a> |
+| 03 | **Register: privacy and consent** | Step 3 of 3: plain-language consent, visibility choice (searchable or not) and protection of health data and minors. | <a href="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png"><img src="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png" alt="Register: privacy and consent wireframe" width="220"></a> |
+| 04 | **Search person** | Private search by partial name and approximate age, in this shelter or in all of them. | <a href="Tareas/wireframes/04%20%C2%B7%20Buscar%20persona.png"><img src="Tareas/wireframes/04%20%C2%B7%20Buscar%20persona.png" alt="Search person wireframe" width="220"></a> |
+| 05 | **Search result** | "Possible match" with a confidence level; only the minimum is released until both parties consent. | <a href="Tareas/wireframes/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png"><img src="Tareas/wireframes/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png" alt="Search result wireframe" width="220"></a> |
+| 06 | **Reunifications** | Case inbox with human mediation: verification question, consent, meeting point and "reunited" status. | <a href="Tareas/wireframes/06%20%C2%B7%20Reencuentros.png"><img src="Tareas/wireframes/06%20%C2%B7%20Reencuentros.png" alt="Reunifications wireframe" width="220"></a> |
+| 07 | **Shelters** | Map and list of shelters with occupancy, plus transfer registration. | <a href="Tareas/wireframes/07%20%C2%B7%20Albergues.png"><img src="Tareas/wireframes/07%20%C2%B7%20Albergues.png" alt="Shelters wireframe" width="220"></a> |
+
+#### From Strategy to Screens
+
+| Strategic principle | Where it appears |
+|---|---|
+| Visibility with protection | Search answers "possible match" or "no match" and never shows a list of people (04, 05) |
+| Two actions up front | "Register person or family" and "Search person" on the home screen (01) |
+| Works when the network doesn't | Offline notice with records saved on the phone, waiting to be sent (01) |
+| People stay in the loop | Confidence level, volunteer verification and a question only the family can answer (05, 06) |
+| One record across agencies | Search across all shelters and transfers between them (04, 07) |
+| Close the loop | "Mark as reunited" action and "Reunited" tab (06) |
+
+---
+
 ## Repository Contents
 
 ```text
@@ -225,9 +259,18 @@ The journey has four stages and eleven actions, each paired with an emotion on a
     ├── Benchmatk/
     │   ├── Benchmark_Competitive_Shelter_Reunification_EN.pdf
     │   └── benchmark-cover.png
-    └── customer-journey-map/
-        ├── Customer Journey Map – Mauricio.pdf
-        └── customer-journey-map.png
+    ├── customer-journey-map/
+    │   ├── Customer Journey Map – Mauricio.pdf
+    │   └── customer-journey-map.png
+    └── wireframes/
+        ├── 01 · Inicio.png
+        ├── 02 · Registrar · Datos básicos.png
+        ├── 03 · Registrar · Privacidad.png
+        ├── 04 · Buscar persona.png
+        ├── 05 · Buscar · Resultado.png
+        ├── 06 · Reencuentros.png
+        ├── 07 · Albergues.png
+        └── figma.md
 ```
 
 ### Folder Breakdown
@@ -240,6 +283,7 @@ The journey has four stages and eleven actions, each paired with an emotion on a
 | `Tareas/UX-personas/` | `UX Person.pdf`, `camila-soto.png`, `elena-castro.png`, `mauricio-tapia.png` | The three UX personas ([section 3.2](#32-ux-personas)): a three-page PDF with one sheet per persona, plus one PNG image for each. |
 | `Tareas/Benchmatk/` | `Benchmark_Competitive_Shelter_Reunification_EN.pdf`, `benchmark-cover.png` | The 15-page Competitive Benchmark report ([section 3.3](#33-benchmark-analysis)) and a preview image of its cover. |
 | `Tareas/customer-journey-map/` | `Customer Journey Map – Mauricio.pdf`, `customer-journey-map.png` | Customer Journey Map for Mauricio Tapia ([section 3.4](#34-customer-journey-map)) and a PNG preview that displays directly on GitHub. |
+| `Tareas/wireframes/` | `01`–`07` PNG screens, `figma.md` | Seven wireframes exported from Figma ([section 3.5](#35-wireframes)) and the link to the Figma file. |
 
 > New activities should be added as a new subfolder inside `Tareas/`, and this section updated to match.
 
