@@ -21,12 +21,12 @@
    - [4.1. Functional Requirements](#41-functional-requirements)
    - [4.2. Restrictions](#42-restrictions)
    - [4.3. Navigation Patterns](#43-navigation-patterns-adopted-from-benchmark)
+5. [Structure](#5-structure)
+   - [5.1. Navigation Flow](#51-navigation-flow)
 - [Repository Contents](#repository-contents)
   - [Folder Breakdown](#folder-breakdown)
 <!--
 
-5. [Structure](#5-structure)
-   - [5.1. Navigation Flow](#51-navigation-flow)
 6. [Skeleton](#6-skeleton)
    - [6.1. Low-Fi Wireframes](#61-low-fi-wireframes)
 7. [Surface](#7-surface)
@@ -323,6 +323,60 @@ The interfaces for each screen are in [section 3.5](#35-wireframes) (wireframes)
 | Human mediation for uncertain cases | Restoring Family Links | Reunifications (06) |
 | Shelter map + list | American Red Cross Shelter Map | Shelters (07) |
 | Persistent bottom navigation with five sections | Mobile standard, adapted | Inicio, Registrar, Buscar, Reencuentros, Albergues |
+
+---
+
+## 5. Structure
+
+> *The structure defines how the screens connect and how people move through them.*
+
+### 5.1. Navigation Flow
+
+The flow covers every feature in the [scope](#4-scope): one main flow, **Register**, and three secondary flows, **Search person**, **Reunification** and **Shelters**. After signing in, Home (01) is the hub; the bottom menu (Inicio, Registrar, Buscar, Reencuentros, Albergues) gives access to every section from any screen.
+
+```mermaid
+flowchart LR
+    L["00 Log in"] --> H["01 Home"]
+
+    subgraph REG["Main flow: Register"]
+        direction LR
+        H -->|Register| R1["02 Basic data"]
+        R1 --> R2["03 Privacy and consent"]
+        R2 -->|Finish| H
+        R1 -.->|No network| O1["02 Basic data (offline)"]
+        O1 --> O2["03 Save record (offline)"]
+        O2 -.->|Network returns| Q["Queue sent"]
+    end
+
+    subgraph SEA["Secondary flow: Search person"]
+        direction LR
+        H -->|Search| S1["04 Search person"]
+        S1 --> S2["05 Result"]
+        S2 --> S3["05A Start verification"]
+        S3 -->|Back| S2
+        S2 -->|Back| S1
+    end
+
+    subgraph REU["Secondary flow: Reunification"]
+        direction LR
+        H -->|Reunifications| C1["06 To verify"]
+        C1 --> C2["06B In contact"]
+        C2 -->|Mark as reunited| C3["06C Reunited"]
+    end
+
+    subgraph SHE["Secondary flow: Shelters"]
+        direction LR
+        H -->|Shelters| A1["07 Shelters"]
+        A1 -->|Register transfer| A2["07A Register transfer"]
+        A2 --> A3["07B Destination chosen"]
+        A3 -->|Confirm| A4["07C Transfer registered"]
+        A4 -->|Back to Shelters| A1
+    end
+```
+
+Offline operation is part of the Register flow: the offline screens (01, 02 and 03) replace the online ones when there is no network, and the saved records are sent when the network returns.
+
+The diagram is also in the [Figma file](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538), section "Flujo de navegación · Structure".
 
 ---
 
