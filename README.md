@@ -24,14 +24,13 @@
    - [5.1. Navigation Flow](#51-navigation-flow)
 6. [Skeleton](#6-skeleton)
    - [6.1. Low-Fi Wireframes](#61-low-fi-wireframes)
-- [Repository Contents](#repository-contents)
-  - [Folder Breakdown](#folder-breakdown)
 7. [Surface](#7-surface)
    - [7.1. Interface Evolution](#71-interface-evolution)
    - [7.2. High Definition Interfaces](#72-high-definition-interfaces)
-<!--
 8. [Annex](#8-annex)
--->
+   - [8.1. AI Usage Log](#81-ai-usage-log)
+- [Repository Contents](#repository-contents)
+  - [Folder Breakdown](#folder-breakdown)
 ---
 
 ## 1. Introduction
@@ -462,6 +461,39 @@ The Hi-Fi screens were designed in Figma and exported as images. They are groupe
 | 07C | **Transfer registered** | <a href="Tareas/hi-fi/07C%20%C2%B7%20Traslado%20registrado.png"><img src="Tareas/hi-fi/07C%20%C2%B7%20Traslado%20registrado.png" alt="Transfer registered Hi-Fi" width="200"></a> |
 
 ---
+
+## 8. Annex
+
+### 8.1. AI Usage Log
+
+This log records how generative AI was used in the project, what it produced and what the team decided. The team is responsible for every decision and every deliverable.
+
+#### Tools
+
+| Tool | Provider | Use |
+|---|---|---|
+| Claude (with the Figma connector) | Anthropic | Palette and typography suggestion, wireframes, Hi-Fi edits.|
+| Figma Make | Figma | First version of the Hi-Fi screens, later edited in Figma. |
+
+#### Log
+
+| # | Date | Task | What the AI produced | What the team did and decided | Where it is used |
+|---|---|---|---|---|---|
+| 1 | Dec 2026 | Choose a color palette and typography for the Hi-Fi | A board in Figma comparing palettes, button usage and fonts, with a suggestion. | The team **selected the light-blue palette** and the **Atkinson Hyperlegible Next** typeface suggested. | Hi-Fi (section 7) |
+| 2 | Dec 2026 | Low-Fi design | Nothing: the **Low-Fi sketches were drawn by hand by the team**. | The team designed the three paper sketches and digitized them. | Paper sketches (section 6.1) |
+| 3 | Dec 2026 | Digital wireframes | Black-and-white wireframes built in Figma from the paper sketches and the Hi-Fi screens, with a title and a description each. | The team reviewed them, asked for corrections (for example, removing the "notify another shelter" action) and exported the images. | Wireframes (section 6.1) |
+| 4 | Dec 2026 | High-definition interfaces | Edits and new screens in Figma on top of the first Hi-Fi: a username and password log-in, online and offline versions of Home and registration, a transfer flow, and fixes to the reunification screens and counters. | The team defined every change, checked the result and exported the final images. | Hi-Fi (section 7) |
+
+#### What the team did without AI
+- Readme redaction
+- The problem definition, the value proposition, the personas, the benchmark and the customer journey map.
+- The decision to leave out features, such as updating the family record and notifying another shelter, and the definition of the main and secondary flows.
+- The hand-drawn Low-Fi sketches.
+- The final review of every deliverable before it was committed.
+
+#### Verification
+
+The AI output was compared with the Figma file and with the repository before use. The text of the interface is in Spanish, and the documentation is in English, as the course requires. The reasons in section 7.1 were drafted by the AI from the project constraints, and the team reviews them.
 
 ---
 
