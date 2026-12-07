@@ -17,14 +17,14 @@
    - [3.3 Benchmark Analysis](#33-benchmark-analysis)
    - [3.4 Customer Journey Map](#34-customer-journey-map)
    - [3.5 Wireframes](#35-wireframes)
-- [Repository Contents](#repository-contents)
-  - [Folder Breakdown](#folder-breakdown)
-<!--
-
 4. [Scope](#4-scope)
    - [4.1. Functional Requirements](#41-functional-requirements)
    - [4.2. Restrictions](#42-restrictions)
    - [4.3. Navigation Patterns](#43-navigation-patterns-adopted-from-benchmark)
+- [Repository Contents](#repository-contents)
+  - [Folder Breakdown](#folder-breakdown)
+<!--
+
 5. [Structure](#5-structure)
    - [5.1. Navigation Flow](#51-navigation-flow)
 6. [Skeleton](#6-skeleton)
@@ -251,6 +251,72 @@ Select an image to open it at full size.
 | People stay in the loop | Confidence level, volunteer verification and a question only the family can answer (05, 06) |
 | One record across agencies | Search across all shelters and transfers between them (04, 07, 07A–07C) |
 | Close the loop | "Mark as reunited" action and "Reunited" tab (06, 06B, 06C) |
+
+## 4. Scope
+
+> *The scope states what the product does and what it does not. Everything below serves one goal.*
+
+**Main goal:** people who are separated, or who are looking for their relatives, can **be reunited**.
+
+**Scope delimitation.** The project has one main flow and one secondary flow. We did not cut functionality to fit a smaller scope: reunification only works as a chain, and each step depends on the one before it. Without registration there is nobody to search for; without a private search there is no match; without human verification and consent a match is unsafe to share; and without transfers between shelters a case cannot be closed when people move. The secondary flow, offline operation, is not another feature set: it is the same flow running under the real conditions of an emergency, when the network fails.
+
+| Flow | Role | Goal | Hi-Fi screens |
+|---|---|---|---|
+| **Reunification** (online) | Main flow | Register people, search for them across shelters, verify, obtain consent, reunite and, if needed, transfer them. | 00, 01 (online), 02, 03, 04, 05, 05A, 05B, 06, 06B, 06C, 07, 07A, 07B, 07C |
+| **Offline operation** | Secondary flow | Keep registering people with no network; records stay on the phone and are sent when the network returns. | 01 (offline), 02 (offline), 03 (offline) |
+
+### 4.1. Functional Requirements
+
+#### Main flow: Reunification (online)
+
+| # | Requirement | Screens |
+|---|---|---|
+| FR-01 | Sign in with username and password to access the shelter team space. | 00 |
+| FR-02 | Home screen with two critical actions up front: "Register person or family" and "Search person", plus today's figures and pending shift tasks. | 01 |
+| FR-03 | Guided registration of a family group in two steps (basic data; privacy and consent), with minimum fields and a "looking for a relative" flag. | 02, 03 |
+| FR-04 | Minors are protected by default: their data is never searchable or shown in results. | 02, 03 |
+| FR-05 | Plain-language consent that sets who can find the person (searchable or not) and protects health data. | 03 |
+| FR-06 | Private search by partial name and approximate age, in this shelter or in all of them; it never shows a list of people. | 04 |
+| FR-07 | Result as "possible match" or "no match" with a confidence level, releasing only the shelter and the status. | 05 |
+| FR-08 | Accompanied verification: a question only the family knows and consent from both parties before sharing data. | 05A |
+| FR-09 | Notify the other shelter so it reviews the possible match, without confirming identity. | 05B |
+| FR-10 | Case inbox with human mediation, split into "To verify", "In contact" and "Reunited". | 06, 06B, 06C |
+| FR-11 | Mark a case as "reunited" and update the counters of every tab. | 06B, 06C |
+| FR-12 | Map and list of shelters with occupancy and availability. | 07 |
+| FR-13 | Register a transfer: person to transfer, list of available destination shelters (full ones cannot be chosen) and confirmation that stays "pending" until the destination confirms arrival. | 07A, 07B, 07C |
+
+#### Secondary flow: Offline operation
+
+| # | Requirement | Screens |
+|---|---|---|
+| FR-14 | Visible "no connection" status in the header and a notice with the number of records saved on the phone. | 01 (offline) |
+| FR-15 | Registration keeps working offline and warns that the record will be saved on the phone and sent when the network returns. | 02 (offline) |
+| FR-16 | The last step changes to "Save record" when there is no network, and the record joins the synchronization queue. | 03 (offline) |
+
+The interfaces for each screen are in [section 3.5](#35-wireframes) (wireframes) and in the [Figma file](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (Hi-Fi).
+
+### 4.2. Restrictions
+
+- **No public directory of people.** Search answers "possible match" or "no match" and never lists names.
+- **The system suggests, a person verifies.** There is no automatic definitive match; contact and sensitive location are shared only after both parties consent.
+- **Minors and health data are protected** and never appear in results.
+- **Pressure and low training.** Volunteers use it standing, in a queue and with little training, so each task must take few steps and few fields.
+- **Unreliable network.** Registration cannot depend on an Internet connection.
+- **Several organizations.** Information is shared across shelters under role-based access, not in separate notebooks.
+- **Mobile first.** The interface is designed for a phone and written in Spanish, the language of its users.
+
+### 4.3. Navigation Patterns (adopted from benchmark)
+
+| Pattern | Origin | Where it appears |
+|---|---|---|
+| Two visible critical actions | Safe & Well, Register.Find.Reunite | Home (01) |
+| Progressive access | RedSafe | Sign-in (00); sensitive steps only after verification |
+| Consent before sharing data | Register.Find.Reunite, Restoring Family Links | Registration (03), verification (05A) |
+| Human mediation for uncertain cases | Restoring Family Links | Reunifications (06) |
+| Shelter map + list | American Red Cross Shelter Map | Shelters (07) |
+| Persistent bottom navigation with five sections | Mobile standard, adapted | Inicio, Registrar, Buscar, Reencuentros, Albergues |
+
+---
 
 ---
 
