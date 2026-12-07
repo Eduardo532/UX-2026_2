@@ -212,23 +212,34 @@ The journey has four stages and eleven actions, each paired with an emotion on a
 
 ### 3.5 Wireframes
 
-The wireframes were designed in Figma and translate the strategy into seven mobile screens for shelter volunteers. The interface is written in Spanish, the language of its users.
+The wireframes were designed in Figma and translate the strategy into eighteen mobile screens (including offline and flow variants) for shelter volunteers, in black and white and aligned with the Hi-Fi interfaces. The interface is written in Spanish, the language of its users.
 
-🔗 [Wireframes in Figma](https://www.figma.com/design/Dz2on0puOLTvwFHMIQcPQh/Wireframes-%E2%80%93-Registro-y-reencuentro-en-albergues?node-id=5-372&t=MwqZnuO3vGndo0zM-0)
+🔗 [Wireframes in Figma](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (section "Wireframes" of the Avances page) · [First version](https://www.figma.com/design/Dz2on0puOLTvwFHMIQcPQh/Wireframes-%E2%80%93-Registro-y-reencuentro-en-albergues?node-id=5-372&t=MwqZnuO3vGndo0zM-0)
 
 #### Screens
 
 Select an image to open it at full size.
 
-| # | Screen | Purpose | Wireframe |
+| # | Screen | Purpose | Preview |
 |---|---|---|---|
-| 01 | **Home** | Shelter dashboard with the two critical actions on top, offline status, today's figures and pending shift tasks. | <a href="Tareas/wireframes/01%20%C2%B7%20Inicio.png"><img src="Tareas/wireframes/01%20%C2%B7%20Inicio.png" alt="Home wireframe" width="220"></a> |
-| 02 | **Register: basic data** | Step 1 of 3: guided family-group intake with minimum fields and a "looking for a relative" flag; minors are protected by default. | <a href="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png"><img src="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png" alt="Register: basic data wireframe" width="220"></a> |
-| 03 | **Register: privacy and consent** | Step 3 of 3: plain-language consent, visibility choice (searchable or not) and protection of health data and minors. | <a href="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png"><img src="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png" alt="Register: privacy and consent wireframe" width="220"></a> |
+| 00 | **Log in** | Username and password sign-in for the shelter team; a single action. | <a href="Tareas/wireframes/00%20%C2%B7%20Iniciar%20sesi%C3%B3n.png"><img src="Tareas/wireframes/00%20%C2%B7%20Iniciar%20sesi%C3%B3n.png" alt="Log in wireframe" width="220"></a> |
+| 01 | **Home (offline)** | Shelter dashboard with the two critical actions on top, an offline notice, today's figures and pending shift tasks. | <a href="Tareas/wireframes/01%20%C2%B7%20Inicio%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/wireframes/01%20%C2%B7%20Inicio%20%28sin%20conexi%C3%B3n%29.png" alt="Home (offline) wireframe" width="220"></a> |
+| 01 | **Home (online)** | Same dashboard with a connection: no offline notice. | <a href="Tareas/wireframes/01%20%C2%B7%20Inicio%20%28en%20l%C3%ADnea%29.png"><img src="Tareas/wireframes/01%20%C2%B7%20Inicio%20%28en%20l%C3%ADnea%29.png" alt="Home (online) wireframe" width="220"></a> |
+| 02 | **Register: basic data** | Step 1 of 2: guided family-group intake with minimum fields and a "looking for a relative" flag; minors are protected by default. | <a href="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png"><img src="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png" alt="Register: basic data wireframe" width="220"></a> |
+| 02 | **Register: basic data (offline)** | Same step with a notice: the record is saved on the phone and sent when the network returns. | <a href="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/wireframes/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos%20%28sin%20conexi%C3%B3n%29.png" alt="Register: basic data (offline) wireframe" width="220"></a> |
+| 03 | **Register: privacy and consent** | Step 2 of 2: plain-language consent, visibility choice (searchable or not) and protection of health data and minors. | <a href="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png"><img src="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png" alt="Register: privacy and consent wireframe" width="220"></a> |
+| 03 | **Register: privacy and consent (offline)** | Same step offline: the record is stored locally and synced later. | <a href="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/wireframes/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad%20%28sin%20conexi%C3%B3n%29.png" alt="Register: privacy and consent (offline) wireframe" width="220"></a> |
 | 04 | **Search person** | Private search by partial name and approximate age, in this shelter or in all of them. | <a href="Tareas/wireframes/04%20%C2%B7%20Buscar%20persona.png"><img src="Tareas/wireframes/04%20%C2%B7%20Buscar%20persona.png" alt="Search person wireframe" width="220"></a> |
 | 05 | **Search result** | "Possible match" with a confidence level; only the minimum is released until both parties consent. | <a href="Tareas/wireframes/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png"><img src="Tareas/wireframes/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png" alt="Search result wireframe" width="220"></a> |
-| 06 | **Reunifications** | Case inbox with human mediation: verification question, consent, meeting point and "reunited" status. | <a href="Tareas/wireframes/06%20%C2%B7%20Reencuentros.png"><img src="Tareas/wireframes/06%20%C2%B7%20Reencuentros.png" alt="Reunifications wireframe" width="220"></a> |
-| 07 | **Shelters** | Map and list of shelters with occupancy, plus transfer registration. | <a href="Tareas/wireframes/07%20%C2%B7%20Albergues.png"><img src="Tareas/wireframes/07%20%C2%B7%20Albergues.png" alt="Shelters wireframe" width="220"></a> |
+| 05A | **Start verification** | Accompanied verification: a question only the family knows, then consent from both parties. | <a href="Tareas/wireframes/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png"><img src="Tareas/wireframes/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png" alt="Start verification wireframe" width="220"></a> |
+| 05B | **Notify the shelter** | Message asking the other shelter to review the possible match; it does not confirm identity. | <a href="Tareas/wireframes/05B%20%C2%B7%20Buscar%20%C2%B7%20Avisar%20al%20albergue.png"><img src="Tareas/wireframes/05B%20%C2%B7%20Buscar%20%C2%B7%20Avisar%20al%20albergue.png" alt="Notify the shelter wireframe" width="220"></a> |
+| 06 | **Reunifications: to verify** | Case inbox with human mediation: verification question and consent. | <a href="Tareas/wireframes/06%20%C2%B7%20Reencuentros%20%C2%B7%20Por%20verificar.png"><img src="Tareas/wireframes/06%20%C2%B7%20Reencuentros%20%C2%B7%20Por%20verificar.png" alt="Reunifications: to verify wireframe" width="220"></a> |
+| 06B | **Reunifications: in contact** | Case with an agreed meeting point and the "Mark as reunited" action. | <a href="Tareas/wireframes/06B%20%C2%B7%20Reencuentros%20%C2%B7%20En%20contacto.png"><img src="Tareas/wireframes/06B%20%C2%B7%20Reencuentros%20%C2%B7%20En%20contacto.png" alt="Reunifications: in contact wireframe" width="220"></a> |
+| 06C | **Reunifications: reunited** | Final stage: reunited cases, including the one just closed, with updated counters. | <a href="Tareas/wireframes/06C%20%C2%B7%20Reencuentros%20%C2%B7%20Reunidos.png"><img src="Tareas/wireframes/06C%20%C2%B7%20Reencuentros%20%C2%B7%20Reunidos.png" alt="Reunifications: reunited wireframe" width="220"></a> |
+| 07 | **Shelters** | Map and list of shelters with occupancy; entry point to register a transfer. | <a href="Tareas/wireframes/07%20%C2%B7%20Albergues.png"><img src="Tareas/wireframes/07%20%C2%B7%20Albergues.png" alt="Shelters wireframe" width="220"></a> |
+| 07A | **Register transfer** | Person to transfer and the list of destination shelters; full shelters cannot be chosen. | <a href="Tareas/wireframes/07A%20%C2%B7%20Registrar%20traslado.png"><img src="Tareas/wireframes/07A%20%C2%B7%20Registrar%20traslado.png" alt="Register transfer wireframe" width="220"></a> |
+| 07B | **Register transfer: destination chosen** | Once a destination is selected, "Confirm transfer" is enabled. | <a href="Tareas/wireframes/07B%20%C2%B7%20Registrar%20traslado%20%C2%B7%20Destino%20elegido.png"><img src="Tareas/wireframes/07B%20%C2%B7%20Registrar%20traslado%20%C2%B7%20Destino%20elegido.png" alt="Register transfer: destination chosen wireframe" width="220"></a> |
+| 07C | **Transfer registered** | Confirmation with a summary; the destination shelter still has to confirm arrival. | <a href="Tareas/wireframes/07C%20%C2%B7%20Traslado%20registrado.png"><img src="Tareas/wireframes/07C%20%C2%B7%20Traslado%20registrado.png" alt="Transfer registered wireframe" width="220"></a> |
 
 #### From Strategy to Screens
 
@@ -236,10 +247,10 @@ Select an image to open it at full size.
 |---|---|
 | Visibility with protection | Search answers "possible match" or "no match" and never shows a list of people (04, 05) |
 | Two actions up front | "Register person or family" and "Search person" on the home screen (01) |
-| Works when the network doesn't | Offline notice with records saved on the phone, waiting to be sent (01) |
+| Works when the network doesn't | Offline notice with records saved on the phone, waiting to be sent (01, 02, 03) |
 | People stay in the loop | Confidence level, volunteer verification and a question only the family can answer (05, 06) |
-| One record across agencies | Search across all shelters and transfers between them (04, 07) |
-| Close the loop | "Mark as reunited" action and "Reunited" tab (06) |
+| One record across agencies | Search across all shelters and transfers between them (04, 07, 07A–07C) |
+| Close the loop | "Mark as reunited" action and "Reunited" tab (06, 06B, 06C) |
 
 ---
 
@@ -263,13 +274,24 @@ Select an image to open it at full size.
     │   ├── Customer Journey Map – Mauricio.pdf
     │   └── customer-journey-map.png
     └── wireframes/
-        ├── 01 · Inicio.png
+        ├── 00 · Iniciar sesión.png
+        ├── 01 · Inicio (sin conexión).png
+        ├── 01 · Inicio (en línea).png
         ├── 02 · Registrar · Datos básicos.png
+        ├── 02 · Registrar · Datos básicos (sin conexión).png
         ├── 03 · Registrar · Privacidad.png
+        ├── 03 · Registrar · Privacidad (sin conexión).png
         ├── 04 · Buscar persona.png
         ├── 05 · Buscar · Resultado.png
-        ├── 06 · Reencuentros.png
+        ├── 05A · Buscar · Iniciar verificación.png
+        ├── 05B · Buscar · Avisar al albergue.png
+        ├── 06 · Reencuentros · Por verificar.png
+        ├── 06B · Reencuentros · En contacto.png
+        ├── 06C · Reencuentros · Reunidos.png
         ├── 07 · Albergues.png
+        ├── 07A · Registrar traslado.png
+        ├── 07B · Registrar traslado · Destino elegido.png
+        ├── 07C · Traslado registrado.png
         └── figma.md
 ```
 
@@ -283,7 +305,7 @@ Select an image to open it at full size.
 | `Tareas/UX-personas/` | `UX Person.pdf`, `camila-soto.png`, `elena-castro.png`, `mauricio-tapia.png` | The three UX personas ([section 3.2](#32-ux-personas)): a three-page PDF with one sheet per persona, plus one PNG image for each. |
 | `Tareas/Benchmatk/` | `Benchmark_Competitive_Shelter_Reunification_EN.pdf`, `benchmark-cover.png` | The 15-page Competitive Benchmark report ([section 3.3](#33-benchmark-analysis)) and a preview image of its cover. |
 | `Tareas/customer-journey-map/` | `Customer Journey Map – Mauricio.pdf`, `customer-journey-map.png` | Customer Journey Map for Mauricio Tapia ([section 3.4](#34-customer-journey-map)) and a PNG preview that displays directly on GitHub. |
-| `Tareas/wireframes/` | `01`–`07` PNG screens, `figma.md` | Seven wireframes exported from Figma ([section 3.5](#35-wireframes)) and the link to the Figma file. |
+| `Tareas/wireframes/` | `00`–`07C` PNG screens, `figma.md` | Eighteen black-and-white wireframes exported from Figma ([section 3.5](#35-wireframes)) and the links to the Figma files. |
 
 > New activities should be added as a new subfolder inside `Tareas/`, and this section updated to match.
 
