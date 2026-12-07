@@ -26,14 +26,11 @@
    - [6.1. Low-Fi Wireframes](#61-low-fi-wireframes)
 - [Repository Contents](#repository-contents)
   - [Folder Breakdown](#folder-breakdown)
-<!--
 7. [Surface](#7-surface)
    - [7.1. Interface Evolution](#71-interface-evolution)
-   - [7.2. Heuristic Evaluation](#72-heuristic-evaluation)
-   - [7.3. Accessibility](#73-accessibility)
-   - [7.4. High Definition Interfaces](#74-high-definition-interfaces)
+   - [7.2. High Definition Interfaces](#72-high-definition-interfaces)
+<!--
 8. [Annex](#8-annex)
-
 -->
 ---
 
@@ -400,6 +397,72 @@ Select an image to open it at full size.
 
 ---
 
+## 7. Surface
+
+> *The surface is the visual layer: color, typography and the final look of every screen.*
+
+### 7.1. Interface Evolution
+
+The interface went through three stages: paper sketches, digital wireframes and high-definition (Hi-Fi) screens. The table lists the key changes and why they were made.
+
+| Stage | Change | Reason |
+|---|---|---|
+| Paper → wireframe | The search asked for family name, family code and phone; the wireframe searches by **partial name and approximate age**. | A person under stress may not remember a code or a phone number, and the benchmark recommends tolerant search that never shows a list of people. |
+| Paper → wireframe | The family registration (name, number of members, adults and minors) became a **group with a holder, members and protected minors**, plus a consent step. | Minors and health data must not be searchable; consent has to be explicit and in plain language. |
+| Paper → wireframe | "Update family record" was **not carried to the screens**. | The scope prioritizes registering, searching, reuniting and transferring people; editing a record can come later. |
+| Wireframe → Hi-Fi | A **log-in screen** with username and password was added (00). | Access is limited to the shelter team, and it keeps sensitive data away from the public. |
+| Wireframe → Hi-Fi | Registration went from **three steps to two** (basic data; privacy and consent). | Fewer steps shorten intake when there is a queue and volunteers have little training. |
+| Wireframe → Hi-Fi | **Offline versions** of Home, basic data and privacy were drawn, with a notice about records saved on the phone and a "Save record" action. | The network may fail during an emergency, and registration cannot depend on it. |
+| Wireframe → Hi-Fi | The search result gained **a verification screen** (05A); "Back" replaced the action to notify another shelter. | The system suggests and a person verifies. Notifying another shelter would add a process that is out of scope. |
+| Wireframe → Hi-Fi | Reunification was split into **"to verify", "in contact" and "reunited"** screens, with counters that update. | It shows the full life of a case and closes the loop when people are reunited. |
+| Wireframe → Hi-Fi | A **transfer flow** was added to Shelters (person, available destinations, confirmation). | Transfers between shelters are part of reunification when people move, and a full shelter cannot be chosen. |
+| Wireframe → Hi-Fi | Black and white gave way to a **blue palette** with green and amber for states, and the **Atkinson Hyperlegible Next** typeface. | Clear states under pressure and a typeface designed for legibility. |
+
+### 7.2. High Definition Interfaces
+
+The Hi-Fi screens were designed in Figma and exported as images. They are grouped by flow, matching the [scope](#4-scope). The interface is in Spanish, the language of its users. Select an image to open it at full size.
+
+🔗 [Hi-Fi in Figma](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538)
+
+#### Main flow: Register
+
+| # | Screen | Preview |
+|---|---|---|
+| 00 | **Log in** | <a href="Tareas/hi-fi/00%20%C2%B7%20Iniciar%20sesi%C3%B3n.png"><img src="Tareas/hi-fi/00%20%C2%B7%20Iniciar%20sesi%C3%B3n.png" alt="Log in Hi-Fi" width="200"></a> |
+| 01 | **Home (online)** | <a href="Tareas/hi-fi/01%20%C2%B7%20Inicio%20%28en%20l%C3%ADnea%29.png"><img src="Tareas/hi-fi/01%20%C2%B7%20Inicio%20%28en%20l%C3%ADnea%29.png" alt="Home (online) Hi-Fi" width="200"></a> |
+| 01 | **Home (offline)** | <a href="Tareas/hi-fi/01%20%C2%B7%20Inicio%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/hi-fi/01%20%C2%B7%20Inicio%20%28sin%20conexi%C3%B3n%29.png" alt="Home (offline) Hi-Fi" width="200"></a> |
+| 02 | **Basic data** | <a href="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png"><img src="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png" alt="Basic data Hi-Fi" width="200"></a> |
+| 02 | **Basic data (offline)** | <a href="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos%20%28sin%20conexi%C3%B3n%29.png" alt="Basic data (offline) Hi-Fi" width="200"></a> |
+| 03 | **Privacy and consent** | <a href="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png"><img src="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png" alt="Privacy and consent Hi-Fi" width="200"></a> |
+| 03 | **Privacy and consent (offline)** | <a href="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad%20%28sin%20conexi%C3%B3n%29.png" alt="Privacy and consent (offline) Hi-Fi" width="200"></a> |
+
+#### Secondary flow: Search person
+
+| # | Screen | Preview |
+|---|---|---|
+| 04 | **Search person** | <a href="Tareas/hi-fi/04%20%C2%B7%20Buscar%20persona.png"><img src="Tareas/hi-fi/04%20%C2%B7%20Buscar%20persona.png" alt="Search person Hi-Fi" width="200"></a> |
+| 05 | **Search result** | <a href="Tareas/hi-fi/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png"><img src="Tareas/hi-fi/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png" alt="Search result Hi-Fi" width="200"></a> |
+| 05A | **Start verification** | <a href="Tareas/hi-fi/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png"><img src="Tareas/hi-fi/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png" alt="Start verification Hi-Fi" width="200"></a> |
+
+#### Secondary flow: Reunification
+
+| # | Screen | Preview |
+|---|---|---|
+| 06 | **To verify** | <a href="Tareas/hi-fi/06%20%C2%B7%20Reencuentros%20%C2%B7%20Por%20verificar.png"><img src="Tareas/hi-fi/06%20%C2%B7%20Reencuentros%20%C2%B7%20Por%20verificar.png" alt="To verify Hi-Fi" width="200"></a> |
+| 06B | **In contact** | <a href="Tareas/hi-fi/06B%20%C2%B7%20Reencuentros%20%C2%B7%20En%20contacto.png"><img src="Tareas/hi-fi/06B%20%C2%B7%20Reencuentros%20%C2%B7%20En%20contacto.png" alt="In contact Hi-Fi" width="200"></a> |
+| 06C | **Reunited** | <a href="Tareas/hi-fi/06C%20%C2%B7%20Reencuentros%20%C2%B7%20Reunidos.png"><img src="Tareas/hi-fi/06C%20%C2%B7%20Reencuentros%20%C2%B7%20Reunidos.png" alt="Reunited Hi-Fi" width="200"></a> |
+
+#### Secondary flow: Shelters
+
+| # | Screen | Preview |
+|---|---|---|
+| 07 | **Shelters** | <a href="Tareas/hi-fi/07%20%C2%B7%20Albergues.png"><img src="Tareas/hi-fi/07%20%C2%B7%20Albergues.png" alt="Shelters Hi-Fi" width="200"></a> |
+| 07A | **Register transfer** | <a href="Tareas/hi-fi/07A%20%C2%B7%20Registrar%20traslado.png"><img src="Tareas/hi-fi/07A%20%C2%B7%20Registrar%20traslado.png" alt="Register transfer Hi-Fi" width="200"></a> |
+| 07B | **Destination chosen** | <a href="Tareas/hi-fi/07B%20%C2%B7%20Registrar%20traslado%20%C2%B7%20Destino%20elegido.png"><img src="Tareas/hi-fi/07B%20%C2%B7%20Registrar%20traslado%20%C2%B7%20Destino%20elegido.png" alt="Destination chosen Hi-Fi" width="200"></a> |
+| 07C | **Transfer registered** | <a href="Tareas/hi-fi/07C%20%C2%B7%20Traslado%20registrado.png"><img src="Tareas/hi-fi/07C%20%C2%B7%20Traslado%20registrado.png" alt="Transfer registered Hi-Fi" width="200"></a> |
+
+---
+
 ---
 
 ## Repository Contents
@@ -421,6 +484,8 @@ Select an image to open it at full size.
     ├── customer-journey-map/
     │   ├── Customer Journey Map – Mauricio.pdf
     │   └── customer-journey-map.png
+    ├── hi-fi/
+    │   └── 00 … 07C PNG screens (17 files)
     ├── low-fi-sketches/
     │   ├── lofi albergues.pdf
     │   ├── lofi-1-busqueda-de-persona.png
@@ -457,6 +522,7 @@ Select an image to open it at full size.
 | `Tareas/UX-personas/` | `UX Person.pdf`, `camila-soto.png`, `elena-castro.png`, `mauricio-tapia.png` | The three UX personas ([section 3.2](#32-ux-personas)): a three-page PDF with one sheet per persona, plus one PNG image for each. |
 | `Tareas/Benchmatk/` | `Benchmark_Competitive_Shelter_Reunification_EN.pdf`, `benchmark-cover.png` | The 15-page Competitive Benchmark report ([section 3.3](#33-benchmark-analysis)) and a preview image of its cover. |
 | `Tareas/customer-journey-map/` | `Customer Journey Map – Mauricio.pdf`, `customer-journey-map.png` | Customer Journey Map for Mauricio Tapia ([section 3.4](#34-customer-journey-map)) and a PNG preview that displays directly on GitHub. |
+| `Tareas/hi-fi/` | `00`–`07C` PNG screens | The 17 high-definition interfaces exported from Figma ([section 7.2](#72-high-definition-interfaces)). |
 | `Tareas/low-fi-sketches/` | `lofi albergues.pdf`, three PNG previews | Digitized paper sketches of the first Low-Fi step ([section 6.1](#61-low-fi-wireframes)): person search, family arrival registration and update of the family record. |
 | `Tareas/wireframes/` | `00`–`07C` PNG screens, `figma.md` | Seventeen black-and-white wireframes exported from Figma ([section 6.1](#61-low-fi-wireframes)) and the links to the Figma files. |
 
