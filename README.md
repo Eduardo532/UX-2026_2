@@ -212,7 +212,7 @@ The journey has four stages and eleven actions, each paired with an emotion on a
 
 ### 3.5 Wireframes
 
-The wireframes were designed in Figma and translate the strategy into eighteen mobile screens (including offline and flow variants) for shelter volunteers, in black and white and aligned with the Hi-Fi interfaces. The interface is written in Spanish, the language of its users.
+The wireframes were designed in Figma and translate the strategy into seventeen mobile screens (including offline and flow variants) for shelter volunteers, in black and white and aligned with the Hi-Fi interfaces. The interface is written in Spanish, the language of its users.
 
 🔗 [Wireframes in Figma](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (section "Wireframes" of the Avances page) · [First version](https://www.figma.com/design/Dz2on0puOLTvwFHMIQcPQh/Wireframes-%E2%80%93-Registro-y-reencuentro-en-albergues?node-id=5-372&t=MwqZnuO3vGndo0zM-0)
 
@@ -232,7 +232,6 @@ Select an image to open it at full size.
 | 04 | **Search person** | Private search by partial name and approximate age, in this shelter or in all of them. | <a href="Tareas/wireframes/04%20%C2%B7%20Buscar%20persona.png"><img src="Tareas/wireframes/04%20%C2%B7%20Buscar%20persona.png" alt="Search person wireframe" width="220"></a> |
 | 05 | **Search result** | "Possible match" with a confidence level; only the minimum is released until both parties consent. | <a href="Tareas/wireframes/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png"><img src="Tareas/wireframes/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png" alt="Search result wireframe" width="220"></a> |
 | 05A | **Start verification** | Accompanied verification: a question only the family knows, then consent from both parties. | <a href="Tareas/wireframes/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png"><img src="Tareas/wireframes/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png" alt="Start verification wireframe" width="220"></a> |
-| 05B | **Notify the shelter** | Message asking the other shelter to review the possible match; it does not confirm identity. | <a href="Tareas/wireframes/05B%20%C2%B7%20Buscar%20%C2%B7%20Avisar%20al%20albergue.png"><img src="Tareas/wireframes/05B%20%C2%B7%20Buscar%20%C2%B7%20Avisar%20al%20albergue.png" alt="Notify the shelter wireframe" width="220"></a> |
 | 06 | **Reunifications: to verify** | Case inbox with human mediation: verification question and consent. | <a href="Tareas/wireframes/06%20%C2%B7%20Reencuentros%20%C2%B7%20Por%20verificar.png"><img src="Tareas/wireframes/06%20%C2%B7%20Reencuentros%20%C2%B7%20Por%20verificar.png" alt="Reunifications: to verify wireframe" width="220"></a> |
 | 06B | **Reunifications: in contact** | Case with an agreed meeting point and the "Mark as reunited" action. | <a href="Tareas/wireframes/06B%20%C2%B7%20Reencuentros%20%C2%B7%20En%20contacto.png"><img src="Tareas/wireframes/06B%20%C2%B7%20Reencuentros%20%C2%B7%20En%20contacto.png" alt="Reunifications: in contact wireframe" width="220"></a> |
 | 06C | **Reunifications: reunited** | Final stage: reunited cases, including the one just closed, with updated counters. | <a href="Tareas/wireframes/06C%20%C2%B7%20Reencuentros%20%C2%B7%20Reunidos.png"><img src="Tareas/wireframes/06C%20%C2%B7%20Reencuentros%20%C2%B7%20Reunidos.png" alt="Reunifications: reunited wireframe" width="220"></a> |
@@ -258,16 +257,18 @@ Select an image to open it at full size.
 
 **Main goal:** people who are separated, or who are looking for their relatives, can **be reunited**.
 
-**Scope delimitation.** The project has one main flow and one secondary flow. We did not cut functionality to fit a smaller scope: reunification only works as a chain, and each step depends on the one before it. Without registration there is nobody to search for; without a private search there is no match; without human verification and consent a match is unsafe to share; and without transfers between shelters a case cannot be closed when people move. The secondary flow, offline operation, is not another feature set: it is the same flow running under the real conditions of an emergency, when the network fails.
+**Scope delimitation.** The project has one main flow, **Register**, and three secondary flows: **Search person**, **Reunification** and **Shelters**. Register is the main flow because every other flow depends on it: without a registered person there is nobody to search for, verify, reunite or transfer. The secondary flows are chained to it, and none can be removed without breaking the path to reunification. Offline operation is not a separate flow: it is the Register flow running with no network, so its screens belong to the main flow.
 
 | Flow | Role | Goal | Hi-Fi screens |
 |---|---|---|---|
-| **Reunification** (online) | Main flow | Register people, search for them across shelters, verify, obtain consent, reunite and, if needed, transfer them. | 00, 01 (online), 02, 03, 04, 05, 05A, 05B, 06, 06B, 06C, 07, 07A, 07B, 07C |
-| **Offline operation** | Secondary flow | Keep registering people with no network; records stay on the phone and are sent when the network returns. | 01 (offline), 02 (offline), 03 (offline) |
+| **Register** | Main flow | Sign in and register a person or family group in two steps, with consent and protection of minors, online or offline. | 00, 01 (online and offline), 02 (online and offline), 03 (online and offline) |
+| **Search person** | Secondary flow | Find out privately whether a person is in a shelter and start the verification. | 04, 05, 05A |
+| **Reunification** | Secondary flow | Verify possible matches with human mediation, follow cases in contact and mark people as reunited. | 06, 06B, 06C |
+| **Shelters** | Secondary flow | See shelters with their occupancy and register the transfer of a person to another shelter. | 07, 07A, 07B, 07C |
 
 ### 4.1. Functional Requirements
 
-#### Main flow: Reunification (online)
+#### Main flow: Register
 
 | # | Requirement | Screens |
 |---|---|---|
@@ -276,22 +277,29 @@ Select an image to open it at full size.
 | FR-03 | Guided registration of a family group in two steps (basic data; privacy and consent), with minimum fields and a "looking for a relative" flag. | 02, 03 |
 | FR-04 | Minors are protected by default: their data is never searchable or shown in results. | 02, 03 |
 | FR-05 | Plain-language consent that sets who can find the person (searchable or not) and protects health data. | 03 |
-| FR-06 | Private search by partial name and approximate age, in this shelter or in all of them; it never shows a list of people. | 04 |
-| FR-07 | Result as "possible match" or "no match" with a confidence level, releasing only the shelter and the status. | 05 |
-| FR-08 | Accompanied verification: a question only the family knows and consent from both parties before sharing data. | 05A |
-| FR-09 | Notify the other shelter so it reviews the possible match, without confirming identity. | 05B |
-| FR-10 | Case inbox with human mediation, split into "To verify", "In contact" and "Reunited". | 06, 06B, 06C |
-| FR-11 | Mark a case as "reunited" and update the counters of every tab. | 06B, 06C |
-| FR-12 | Map and list of shelters with occupancy and availability. | 07 |
-| FR-13 | Register a transfer: person to transfer, list of available destination shelters (full ones cannot be chosen) and confirmation that stays "pending" until the destination confirms arrival. | 07A, 07B, 07C |
+| FR-06 | Registration keeps working with no network: a "no connection" status, a notice with the records saved on the phone, and a "Save record" last step that queues the record to be sent when the network returns. | 01, 02, 03 (offline) |
 
-#### Secondary flow: Offline operation
+#### Secondary flow: Search person
 
 | # | Requirement | Screens |
 |---|---|---|
-| FR-14 | Visible "no connection" status in the header and a notice with the number of records saved on the phone. | 01 (offline) |
-| FR-15 | Registration keeps working offline and warns that the record will be saved on the phone and sent when the network returns. | 02 (offline) |
-| FR-16 | The last step changes to "Save record" when there is no network, and the record joins the synchronization queue. | 03 (offline) |
+| FR-07 | Private search by partial name and approximate age, in this shelter or in all of them; it never shows a list of people. | 04 |
+| FR-08 | Result as "possible match" or "no match" with a confidence level, releasing only the shelter and the status. | 05 |
+| FR-09 | Accompanied verification: a question only the family knows and consent from both parties before sharing data. | 05A |
+
+#### Secondary flow: Reunification
+
+| # | Requirement | Screens |
+|---|---|---|
+| FR-10 | Case inbox with human mediation, split into "To verify", "In contact" and "Reunited". | 06, 06B, 06C |
+| FR-11 | Mark a case as "reunited" and update the counters of every tab. | 06B, 06C |
+
+#### Secondary flow: Shelters
+
+| # | Requirement | Screens |
+|---|---|---|
+| FR-12 | Map and list of shelters with occupancy and availability. | 07 |
+| FR-13 | Register a transfer: person to transfer, list of available destination shelters (full ones cannot be chosen) and confirmation that stays "pending" until the destination confirms arrival. | 07A, 07B, 07C |
 
 The interfaces for each screen are in [section 3.5](#35-wireframes) (wireframes) and in the [Figma file](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (Hi-Fi).
 
@@ -350,7 +358,6 @@ The interfaces for each screen are in [section 3.5](#35-wireframes) (wireframes)
         ├── 04 · Buscar persona.png
         ├── 05 · Buscar · Resultado.png
         ├── 05A · Buscar · Iniciar verificación.png
-        ├── 05B · Buscar · Avisar al albergue.png
         ├── 06 · Reencuentros · Por verificar.png
         ├── 06B · Reencuentros · En contacto.png
         ├── 06C · Reencuentros · Reunidos.png
@@ -371,7 +378,7 @@ The interfaces for each screen are in [section 3.5](#35-wireframes) (wireframes)
 | `Tareas/UX-personas/` | `UX Person.pdf`, `camila-soto.png`, `elena-castro.png`, `mauricio-tapia.png` | The three UX personas ([section 3.2](#32-ux-personas)): a three-page PDF with one sheet per persona, plus one PNG image for each. |
 | `Tareas/Benchmatk/` | `Benchmark_Competitive_Shelter_Reunification_EN.pdf`, `benchmark-cover.png` | The 15-page Competitive Benchmark report ([section 3.3](#33-benchmark-analysis)) and a preview image of its cover. |
 | `Tareas/customer-journey-map/` | `Customer Journey Map – Mauricio.pdf`, `customer-journey-map.png` | Customer Journey Map for Mauricio Tapia ([section 3.4](#34-customer-journey-map)) and a PNG preview that displays directly on GitHub. |
-| `Tareas/wireframes/` | `00`–`07C` PNG screens, `figma.md` | Eighteen black-and-white wireframes exported from Figma ([section 3.5](#35-wireframes)) and the links to the Figma files. |
+| `Tareas/wireframes/` | `00`–`07C` PNG screens, `figma.md` | Seventeen black-and-white wireframes exported from Figma ([section 3.5](#35-wireframes)) and the links to the Figma files. |
 
 > New activities should be added as a new subfolder inside `Tareas/`, and this section updated to match.
 
