@@ -1,4 +1,4 @@
-# UX-2026_2
+# ReunitApp
 >
 
 **Course:** Diseño de Experiencia de Usuario e Interacción Humano Computador — UXD-HCI 2026  
