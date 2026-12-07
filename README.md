@@ -351,6 +351,20 @@ The diagram is also in the [Figma file](https://www.figma.com/design/7Jm1Hk6xlb6
 
 ### 6.1. Low-Fi Wireframes
 
+#### Paper sketches
+
+The first Low-Fi step was done by hand on paper: three sketches, one per core task. They were digitized in a single document: 📄 [Paper sketches (PDF)](Tareas/low-fi-sketches/lofi%20albergues.pdf).
+
+| Sketch | What it shows | Preview |
+|---|---|---|
+| **Person search** | Search form (name, family code, optional phone) and the result with a possible match and a "request contact" action. | <a href="Tareas/low-fi-sketches/lofi-1-busqueda-de-persona.png"><img src="Tareas/low-fi-sketches/lofi-1-busqueda-de-persona.png" alt="Person search paper sketch" width="260"></a> |
+| **Family arrival registration** | Register a family (name, number of members, adults and minors) and the confirmation with the family code and a note to assign a shelter. | <a href="Tareas/low-fi-sketches/lofi-2-registro-llegada-familia.png"><img src="Tareas/low-fi-sketches/lofi-2-registro-llegada-familia.png" alt="Family arrival registration paper sketch" width="260"></a> |
+| **Update family record** | Choose what to update (members, status, general info) and edit each member of the family. | <a href="Tareas/low-fi-sketches/lofi-3-actualizar-ficha-familiar.png"><img src="Tareas/low-fi-sketches/lofi-3-actualizar-ficha-familiar.png" alt="Update family record paper sketch" width="260"></a> |
+
+The sketches already show the idea that the Hi-Fi keeps: a short form with minimum fields, a confirmation with a code, and a search that answers without listing people. The digital wireframes below refine them and add the flows that came later (verification, reunification, transfers and offline operation).
+
+#### Digital wireframes
+
 The wireframes were designed in Figma and translate the strategy into seventeen mobile screens (including offline and flow variants) for shelter volunteers, in black and white and aligned with the Hi-Fi interfaces. The interface is written in Spanish, the language of its users.
 
 🔗 [Wireframes in Figma](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (section "Wireframes" of the Avances page) · [First version](https://www.figma.com/design/Dz2on0puOLTvwFHMIQcPQh/Wireframes-%E2%80%93-Registro-y-reencuentro-en-albergues?node-id=5-372&t=MwqZnuO3vGndo0zM-0)
@@ -407,6 +421,11 @@ Select an image to open it at full size.
     ├── customer-journey-map/
     │   ├── Customer Journey Map – Mauricio.pdf
     │   └── customer-journey-map.png
+    ├── low-fi-sketches/
+    │   ├── lofi albergues.pdf
+    │   ├── lofi-1-busqueda-de-persona.png
+    │   ├── lofi-2-registro-llegada-familia.png
+    │   └── lofi-3-actualizar-ficha-familiar.png
     └── wireframes/
         ├── 00 · Iniciar sesión.png
         ├── 01 · Inicio (sin conexión).png
@@ -438,6 +457,7 @@ Select an image to open it at full size.
 | `Tareas/UX-personas/` | `UX Person.pdf`, `camila-soto.png`, `elena-castro.png`, `mauricio-tapia.png` | The three UX personas ([section 3.2](#32-ux-personas)): a three-page PDF with one sheet per persona, plus one PNG image for each. |
 | `Tareas/Benchmatk/` | `Benchmark_Competitive_Shelter_Reunification_EN.pdf`, `benchmark-cover.png` | The 15-page Competitive Benchmark report ([section 3.3](#33-benchmark-analysis)) and a preview image of its cover. |
 | `Tareas/customer-journey-map/` | `Customer Journey Map – Mauricio.pdf`, `customer-journey-map.png` | Customer Journey Map for Mauricio Tapia ([section 3.4](#34-customer-journey-map)) and a PNG preview that displays directly on GitHub. |
+| `Tareas/low-fi-sketches/` | `lofi albergues.pdf`, three PNG previews | Digitized paper sketches of the first Low-Fi step ([section 6.1](#61-low-fi-wireframes)): person search, family arrival registration and update of the family record. |
 | `Tareas/wireframes/` | `00`–`07C` PNG screens, `figma.md` | Seventeen black-and-white wireframes exported from Figma ([section 6.1](#61-low-fi-wireframes)) and the links to the Figma files. |
 
 > New activities should be added as a new subfolder inside `Tareas/`, and this section updated to match.
