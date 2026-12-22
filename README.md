@@ -549,7 +549,7 @@ This log records how generative AI was used in the project, what it produced and
 | 3 | Dec 2026 | Digital wireframes | Black-and-white wireframes built in Figma from the paper sketches and the Hi-Fi screens, with a title and a description each. | The team reviewed them, asked for corrections (for example, removing the "notify another shelter" action) and exported the images. | Wireframes (section 6.1) |
 | 4 | Dec 2026 | High-definition interfaces | Edits and new screens in Figma on top of the first Hi-Fi: a username and password log-in, online and offline versions of Home and registration, a transfer flow, and fixes to the reunification screens and counters. | The team defined every change, checked the result and exported #### Decisions per artifact (Milestone 2)
 
-At least three human decisions for each artifact. `TODO(team)`: confirm who decided each one.
+At least three human decisions for each artifact. The team confirms who decided each one.
 
 | Artifact | # | AI suggestion | Team decision | Why |
 |---|---|---|---|---|
