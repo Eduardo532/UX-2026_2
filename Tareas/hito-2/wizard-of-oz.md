@@ -142,10 +142,10 @@ One sheet per participant (code: P__).
 
 | # | What we saw | Change decided | State in Figma |
 |---|---|---|---|
-| 1 | In 04A (and 02A) the consent checkbox comes **already checked**. P1 asked the relative for consent aloud but never touched the box. | The box starts **unchecked** and the "Take photo" button stays disabled until it is checked. | Pending |
-| 2 | In T5 the verification answer was wrong and **no screen exists** for that case; the wizard had to improvise "The answer does not match". | Design a "Verification failed" screen: no data shared, "Not the person", and "Try again" (one retry) or "Ask a coordinator". | Pending |
-| 3 | In T5 P1 told the man that "there is a person who matches" after the failed verification, which confirms that a record exists. | A note in 06 and in the volunteer guide: after a failed check, share nothing, not even that there is a match. | Pending |
-| 4 | In T4 P1 said "we do not have a similar person" and did not say that this does not mean the person is absent. | In 05D, make the sentence "This does not mean the person is not in a shelter" bigger and put it before the buttons. | Pending |
+| 1 | In 04A (and 02A) the consent checkbox comes **already checked**. P1 asked the relative for consent aloud but never touched the box. | The box starts **unchecked** and the "Take photo" button stays disabled until it is checked. | Done in 04A and 02A (22 Dec). The "Choose from gallery" button is also disabled. |
+| 2 | In T5 the verification answer was wrong and **no screen exists** for that case; the wizard had to improvise "The answer does not match". | Design a "Verification failed" screen: no data shared, "Not the person", and "Try again" (one retry) or "Ask a coordinator". | Done: new screen 05E · Verification failed (22 Dec). It is not yet drawn in the navigation flow diagram. |
+| 3 | In T5 P1 told the man that "there is a person who matches" after the failed verification, which confirms that a record exists. | A note in 06 and in the volunteer guide: after a failed check, share nothing, not even that there is a match. |Done in 06 (note under the open case) and in 05E. The volunteer guide text is still to write. |
+| 4 | In T4 P1 said "we do not have a similar person" and did not say that this does not mean the person is absent. | In 05D, make the sentence "This does not mean the person is not in a shelter" bigger and put it before the buttons. | Done in 05D (18 px, semibold, above the buttons). 05C now also says "It can be wrong. A person verifies." and "91% · not certain". |
 | 5 | P1 asked for **more ways to verify** (the app has one question). | Future work: a second question or a check by the shelter coordinator. | Future work |
 | 6 | P1 had to ask to see the search screen again (the test was run with images). | None. It is a limit of this pilot. | None |
 
