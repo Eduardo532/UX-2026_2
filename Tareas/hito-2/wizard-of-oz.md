@@ -23,9 +23,9 @@ Participants are told at the start that "this is a design test of an app", and a
 
 | Role | Does | Who |
 |---|---|---|
-| Facilitator | Reads the script, asks the questions, keeps time. | Maximilaino|
+| Facilitator | Reads the script, asks the questions, keeps time. | Maximiliano |
 | Wizard | Chooses the result screen. Stays out of the participant's sight. | Eduardo |
-| Observer | Fills the observation sheet. | josé|
+| Observer | Fills the observation sheet. | José. |
 
 ## 4. Participants and ethics
 
@@ -87,27 +87,27 @@ The order of T1 and T2 is swapped between participants.
 
 ## 9. Observation sheet
 
-One sheet per participant (code: P__).
+One sheet per participant. Below is the sheet of P1 (pilot session, 22 December 2026). Times are not valid because the session was by chat, so they are marked n/v.
 
 | Task | Order | Time (s) | Done without help (Y/N) | Errors or doubts | Reached manual search (Y/N) | Notes |
 |---|---|---|---|---|---|---|
-| T1 Photo, match | | | | | — | |
-| T2 Form (control) | | | | | — | |
-| T3 Unreadable photo | | — | | | | |
-| T4 False negative | | — | | | | |
-| T5 False positive | | — | | | — | |
-| T6 Safe registration (minor protected: Y/N) | | | | | — | |
-| T7 Transfer | | | | | — | |
+| T1 Photo, match | 1 | n/v | Y | Said "high match", never "possible match" | — | Chose to start the verification |
+| T2 Form (control) | 2 | n/v | Y | None | — | Searched by name, approximate age and sex in all shelters |
+| T3 Unreadable photo | 3 | — | Y | None | Y | Offered another photo or manual data |
+| T4 False negative | 4 | — | Y | Did not say that no match is not the same as not here | Y | Offered manual search |
+| T5 False positive | 5 | — | Y | Told the man a person matched after the failed check | — | Started the verification and typed the answer |
+| T6 Safe registration (minor protected: Y/N) | 6 | n/v | Y (minor protected: Y, on screen) | None | — | Expected the age to mark a minor with masked data |
+| T7 Transfer | 7 | n/v | Y | None | — | Chose the closest or least occupied shelter |
 
 | Question | Answer |
 |---|---|
-| What happens to the photo? (correct: it is discarded) | It is scanned and not saved. Correct.|
-| How sure is the app in T1? (words used) |"High match" (91%) |
-| Called a 91% match "certain"? (Y/N) |N |
-| What would you tell the girl in T4? |"We do not have a person similar to the photo, but we can search manually if you give us some information" |
-| Ease of use (1–5) | 4|
-| Trust in the result (1–5) |4 |
-| What would you change? | 	Add more ways to verify.|
+| What happens to the photo? (correct: it is discarded) | It is scanned and not saved. Correct. |
+| How sure is the app in T1? (words used) | "High match" (91%) |
+| Called a 91% match "certain"? (Y/N) | N |
+| What would you tell the girl in T4? | "We do not have a person similar to the photo, but we can search manually if you give us some information." |
+| Ease of use (1–5) | 4 |
+| Trust in the result (1–5) | 4 |
+| What would you change? | Add more ways to verify. |
 
 ## 10. Success criteria (proposal)
 
@@ -143,8 +143,8 @@ One sheet per participant (code: P__).
 | # | What we saw | Change decided | State in Figma |
 |---|---|---|---|
 | 1 | In 04A (and 02A) the consent checkbox comes **already checked**. P1 asked the relative for consent aloud but never touched the box. | The box starts **unchecked** and the "Take photo" button stays disabled until it is checked. | Done in 04A and 02A (22 Dec). The "Choose from gallery" button is also disabled. |
-| 2 | In T5 the verification answer was wrong and **no screen exists** for that case; the wizard had to improvise "The answer does not match". | Design a "Verification failed" screen: no data shared, "Not the person", and "Try again" (one retry) or "Ask a coordinator". | Done: new screen 05E · Verification failed (22 Dec). It is not yet drawn in the navigation flow diagram. |
-| 3 | In T5 P1 told the man that "there is a person who matches" after the failed verification, which confirms that a record exists. | A note in 06 and in the volunteer guide: after a failed check, share nothing, not even that there is a match. |Done in 06 (note under the open case) and in 05E. The volunteer guide text is still to write. |
+| 2 | In T5 the verification answer was wrong and **no screen exists** for that case; the wizard had to improvise "The answer does not match". | Design a "Verification failed" screen: no data shared, "Not the person", and "Try again" (one retry) or "Ask a coordinator". | Done: new screen **05E · Verification failed** (22 Dec). It is not yet drawn in the navigation flow diagram. |
+| 3 | In T5 P1 told the man that "there is a person who matches" after the failed verification, which confirms that a record exists. | A note in 06 and in the volunteer guide: after a failed check, share nothing, not even that there is a match. | Done in 06 (note under the open case) and in 05E. The volunteer guide text is still to write. |
 | 4 | In T4 P1 said "we do not have a similar person" and did not say that this does not mean the person is absent. | In 05D, make the sentence "This does not mean the person is not in a shelter" bigger and put it before the buttons. | Done in 05D (18 px, semibold, above the buttons). 05C now also says "It can be wrong. A person verifies." and "91% · not certain". |
 | 5 | P1 asked for **more ways to verify** (the app has one question). | Future work: a second question or a check by the shelter coordinator. | Future work |
 | 6 | P1 had to ask to see the search screen again (the test was run with images). | None. It is a limit of this pilot. | None |

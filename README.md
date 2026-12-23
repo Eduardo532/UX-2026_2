@@ -343,6 +343,8 @@ flowchart LR
         P3 --> S3["05A Start verification"]
         S2 --> S3
         S3 -->|Back| S2
+        S3 -->|Wrong answer| P6["05E Verification failed"]
+        P6 -->|Try again| S3
         S2 -->|Back| S1
     end
 
@@ -472,7 +474,7 @@ The Hi-Fi screens were designed in Figma and exported as images (all 390 × 1100
 
 #### Navigation flow
 
-All 29 screens and how they connect. Dashed lines and amber cards are errors or alternative states; gray cards are the offline variants.
+The diagram shows 29 screens and how they connect. Dashed lines and amber cards are errors or alternative states; gray cards are the offline variants. After the Wizard of Oz pilot we added three screens that are not drawn in the diagram yet: **05E** (Verification failed, reached from 05A after a wrong answer) and the **consent accepted** states of 04A and 02A (clicking the checkbox in the prototype enables the photo buttons). The Figma file now has 32 screens.
 
 <a href="Tareas/hito-2/flujo-de-navegacion.png"><img src="Tareas/hito-2/flujo-de-navegacion.png" alt="Navigation flow of the 29 screens" width="900"></a>
 
@@ -486,6 +488,7 @@ All 29 screens and how they connect. Dashed lines and amber cards are errors or 
 | 02 | **Basic data (step 1 of 3)** | <a href="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png"><img src="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos.png" alt="Basic data (step 1 of 3) Hi-Fi" width="200"></a> |
 | 02 | **Basic data (offline)** | <a href="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/hi-fi/02%20%C2%B7%20Registrar%20%C2%B7%20Datos%20b%C3%A1sicos%20%28sin%20conexi%C3%B3n%29.png" alt="Basic data (offline) Hi-Fi" width="200"></a> |
 | 02A | **Facial identifier, optional (step 2 of 3)** | <a href="Tareas/hi-fi/02A%20%C2%B7%20Registrar%20%C2%B7%20Identificador%20facial%20%28opcional%29.png"><img src="Tareas/hi-fi/02A%20%C2%B7%20Registrar%20%C2%B7%20Identificador%20facial%20%28opcional%29.png" alt="Facial identifier, optional (step 2 of 3) Hi-Fi" width="200"></a> |
+| 02A | **Facial identifier, consent accepted** | <a href="Tareas/hi-fi/02A%20%C2%B7%20Registrar%20%C2%B7%20Identificador%20facial%20%28opcional%29%20%C2%B7%20consentimiento%20aceptado.png"><img src="Tareas/hi-fi/02A%20%C2%B7%20Registrar%20%C2%B7%20Identificador%20facial%20%28opcional%29%20%C2%B7%20consentimiento%20aceptado.png" alt="Facial identifier, consent accepted Hi-Fi" width="200"></a> |
 | 02B | **Identifier created** | <a href="Tareas/hi-fi/02B%20%C2%B7%20Registrar%20%C2%B7%20Identificador%20creado.png"><img src="Tareas/hi-fi/02B%20%C2%B7%20Registrar%20%C2%B7%20Identificador%20creado.png" alt="Identifier created Hi-Fi" width="200"></a> |
 | 03 | **Privacy and consent (step 3 of 3)** | <a href="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png"><img src="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad.png" alt="Privacy and consent (step 3 of 3) Hi-Fi" width="200"></a> |
 | 03 | **Privacy and consent (offline)** | <a href="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad%20%28sin%20conexi%C3%B3n%29.png"><img src="Tareas/hi-fi/03%20%C2%B7%20Registrar%20%C2%B7%20Privacidad%20%28sin%20conexi%C3%B3n%29.png" alt="Privacy and consent (offline) Hi-Fi" width="200"></a> |
@@ -497,12 +500,14 @@ All 29 screens and how they connect. Dashed lines and amber cards are errors or 
 |---|---|---|
 | 04 | **Search person** | <a href="Tareas/hi-fi/04%20%C2%B7%20Buscar%20persona.png"><img src="Tareas/hi-fi/04%20%C2%B7%20Buscar%20persona.png" alt="Search person Hi-Fi" width="200"></a> |
 | 04A | **Search by photo** | <a href="Tareas/hi-fi/04A%20%C2%B7%20Buscar%20%C2%B7%20Por%20foto.png"><img src="Tareas/hi-fi/04A%20%C2%B7%20Buscar%20%C2%B7%20Por%20foto.png" alt="Search by photo Hi-Fi" width="200"></a> |
+| 04A | **Search by photo, consent accepted** | <a href="Tareas/hi-fi/04A%20%C2%B7%20Buscar%20%C2%B7%20Por%20foto%20%C2%B7%20consentimiento%20aceptado.png"><img src="Tareas/hi-fi/04A%20%C2%B7%20Buscar%20%C2%B7%20Por%20foto%20%C2%B7%20consentimiento%20aceptado.png" alt="Search by photo, consent accepted Hi-Fi" width="200"></a> |
 | 04B | **Analyzing photo** | <a href="Tareas/hi-fi/04B%20%C2%B7%20Buscar%20%C2%B7%20Analizando%20foto.png"><img src="Tareas/hi-fi/04B%20%C2%B7%20Buscar%20%C2%B7%20Analizando%20foto.png" alt="Analyzing photo Hi-Fi" width="200"></a> |
 | 04C | **Photo not valid** | <a href="Tareas/hi-fi/04C%20%C2%B7%20Buscar%20%C2%B7%20Foto%20no%20v%C3%A1lida.png"><img src="Tareas/hi-fi/04C%20%C2%B7%20Buscar%20%C2%B7%20Foto%20no%20v%C3%A1lida.png" alt="Photo not valid Hi-Fi" width="200"></a> |
 | 05C | **Photo result** | <a href="Tareas/hi-fi/05C%20%C2%B7%20Buscar%20por%20foto%20%C2%B7%20Resultado.png"><img src="Tareas/hi-fi/05C%20%C2%B7%20Buscar%20por%20foto%20%C2%B7%20Resultado.png" alt="Photo result Hi-Fi" width="200"></a> |
 | 05D | **No match by photo** | <a href="Tareas/hi-fi/05D%20%C2%B7%20Buscar%20por%20foto%20%C2%B7%20Sin%20coincidencia.png"><img src="Tareas/hi-fi/05D%20%C2%B7%20Buscar%20por%20foto%20%C2%B7%20Sin%20coincidencia.png" alt="No match by photo Hi-Fi" width="200"></a> |
 | 05 | **Search result** | <a href="Tareas/hi-fi/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png"><img src="Tareas/hi-fi/05%20%C2%B7%20Buscar%20%C2%B7%20Resultado.png" alt="Search result Hi-Fi" width="200"></a> |
 | 05A | **Start verification** | <a href="Tareas/hi-fi/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png"><img src="Tareas/hi-fi/05A%20%C2%B7%20Buscar%20%C2%B7%20Iniciar%20verificaci%C3%B3n.png" alt="Start verification Hi-Fi" width="200"></a> |
+| 05E | **Verification failed** | <a href="Tareas/hi-fi/05E%20%C2%B7%20Verificaci%C3%B3n%20%C2%B7%20Fallida.png"><img src="Tareas/hi-fi/05E%20%C2%B7%20Verificaci%C3%B3n%20%C2%B7%20Fallida.png" alt="Verification failed Hi-Fi" width="200"></a> |
 
 #### Secondary flow: Reunification
 
@@ -557,7 +562,7 @@ This log records how generative AI was used in the project, what it produced and
 
 #### Decisions per artifact (Milestone 2)
 
-At least three human decisions for each artifact. The last column names the team member who made each decision, and the team confirmed it.
+At least three human decisions for each artifact. The team confirms who decided each one (last column).
 
 | Artifact | # | AI suggestion | Team decision | Why | Decided by |
 |---|---|---|---|---|---|
@@ -692,7 +697,7 @@ Main results: all text pairs pass AA contrast (at least 5.5 : 1); the input fiel
 
 Full kit: [`Tareas/hito-2/wizard-of-oz.md`](Tareas/hito-2/wizard-of-oz.md) (script, wizard guide, observation sheet and criteria).
 
-The Figma prototype looks real; a team member (the "wizard") decides in secret which result screen appears, and the participants learn at the end that the AI was simulated. Five to eight people play a shelter volunteer and do tasks: find a person by photo, find a person with the form (control), an unreadable photo, a false negative, a false positive, and a safe registration. We measure time (photo vs. form), task success, whether people understand that the photo is discarded, whether they trust a 91% match at the right level, and whether they recover with manual search. **Results of the pilot session (Tuesday 22 December 2026, 3 participant, José as observer Maximiliano as Facilitator and Diego as a wizard).** P1, a team member who already knew the design, finished 7 of 7 tasks without help, rated ease of use 4/5 and trust in the result 4/5, said the photo is not stored, and in the three failure tasks reached a human or manual step. The session showed six findings, mainly: the consent checkbox comes pre-checked (it must start unchecked), there is no screen for a failed verification, the match is called "high match" instead of "possible match", and after a failed check the volunteer still confirmed that a match exists. They are listed in [section 11 of the kit](Tareas/hito-2/wizard-of-oz.md). With one participant who knows the product, these results find problems; they do not prove the criteria. The next step is to repeat the sessions with other people and a stopwatch.
+The Figma prototype looks real; a team member (the "wizard") decides in secret which result screen appears, and the participants learn at the end that the AI was simulated. Five to eight people play a shelter volunteer and do tasks: find a person by photo, find a person with the form (control), an unreadable photo, a false negative, a false positive, and a safe registration. We measure time (photo vs. form), task success, whether people understand that the photo is discarded, whether they trust a 91% match at the right level, and whether they recover with manual search. Results of the pilot session (Tuesday 22 December 2026, 3 participant, José as observer Maximiliano as Facilitator and Diego as a wizard). P1, a team member who already knew the design, finished 7 of 7 tasks without help, rated ease of use 4/5 and trust in the result 4/5, said the photo is not stored, and in the three failure tasks reached a human or manual step. The session showed six findings, mainly: the consent checkbox comes pre-checked (it must start unchecked), there is no screen for a failed verification, the match is called "high match" instead of "possible match", and after a failed check the volunteer still confirmed that a match exists. They are [`listed in section 11 of the kit`]. With one participant who knows the product, these results find problems; they do not prove the criteria. The next step is to repeat the sessions with other people and a stopwatch.
 
 ---
 
@@ -716,7 +721,7 @@ The Figma prototype looks real; a team member (the "wizard") decides in secret w
     │   ├── Customer Journey Map – Mauricio.pdf
     │   └── customer-journey-map.png
     ├── hi-fi/
-    │   └── 00 … 07C PNG screens (29 files)
+    │   └── 00 … 07C PNG screens (32 files)
     ├── hito-2/
     │   ├── flujo-de-navegacion.png
     │   ├── heuristic-and-accessibility-evaluation.md
@@ -741,7 +746,7 @@ The Figma prototype looks real; a team member (the "wizard") decides in secret w
 | `Tareas/UX-personas/` | `UX Person.pdf`, `camila-soto.png`, `elena-castro.png`, `mauricio-tapia.png` | The three UX personas ([section 3.2](#32-ux-personas)): a three-page PDF with one sheet per persona, plus one PNG image for each. |
 | `Tareas/Benchmatk/` | `Benchmark_Competitive_Shelter_Reunification_EN.pdf`, `benchmark-cover.png` | The 15-page Competitive Benchmark report ([section 3.3](#33-benchmark-analysis)) and a preview image of its cover. |
 | `Tareas/customer-journey-map/` | `Customer Journey Map – Mauricio.pdf`, `customer-journey-map.png` | Customer Journey Map for Mauricio Tapia ([section 3.4](#34-customer-journey-map)) and a PNG preview that displays directly on GitHub. |
-| `Tareas/hi-fi/` | `00`–`07C` PNG screens | The 29 high-definition interfaces exported from Figma, 390 × 1100 ([section 7.2](#72-high-definition-interfaces)). |
+| `Tareas/hi-fi/` | `00`–`07C` PNG screens | The 32 high-definition interfaces exported from Figma, 390 × 1100 ([section 7.2](#72-high-definition-interfaces)). |
 | `Tareas/hito-2/` | `heuristic-and-accessibility-evaluation.md`, `wizard-of-oz.md` | Milestone 2: heuristic and accessibility evaluation, and the Wizard of Oz kit ([section 9](#9-human-ai-layer-milestone-2)). |
 | `Tareas/low-fi-sketches/` | `lofi albergues.pdf`, three PNG previews | Digitized paper sketches of the first Low-Fi step ([section 6.1](#61-low-fi-wireframes)): person search, family arrival registration and update of the family record. |
 | `Tareas/wireframes/` | `00`–`07C` PNG screens, `figma.md` | Twenty-five black-and-white wireframes exported from Figma ([section 6.1](#61-low-fi-wireframes)) and the links to the Figma files. |
