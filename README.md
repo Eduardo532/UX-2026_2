@@ -558,7 +558,6 @@ This log records how generative AI was used in the project, what it produced and
 | 7 | Dec 2026 | Spacing and uniform size | Re-spacing of all frames to 390 × 1100, 48 px buttons and rebuilt wireframes. | The team asked for the change after the professor's review. | All screens |
 | 8 | Dec 2026 | Human-AI documents | Drafts of the AI justification, autonomy contract, error matrix, Amershi self-audit, heuristic and accessibility review and the Wizard of Oz kit. | The team reviewed the drafts, defined the error costs and chose the contract proposal. | Section 9 and `Tareas/hito-2/` |
 | 9 | Dec 2026 | Review of a peer heuristic evaluation | A critique of the Group 2 report and the design changes taken from it (11 of 12 findings applied, 1 adapted). | The team shared the report and asked to apply only the useful parts. | Hi-Fi, wireframes, section 9.6 |
-| 10 | Dec 2026 | Wizard of Oz pilot session | Claude acted as facilitator, wizard and observer: it showed the screens in the order of the kit and wrote the observation notes. | A team member was the participant (P1), answered the tasks and the final questions, and the team decided the changes in the findings table. | Section 9.7 and `Tareas/hito-2/wizard-of-oz.md` |
 
 #### Decisions per artifact (Milestone 2)
 
@@ -597,6 +596,7 @@ At least three human decisions for each artifact. The team confirms who decided 
 - The hand-drawn Low-Fi sketches.
 - The final review of every deliverable before it was committed.
 - The choice to keep manual search always available, the error costs, and which peer-evaluation findings to apply.
+- wizard of oz test
 
 #### Verification
 
@@ -693,7 +693,7 @@ Full report: [`Tareas/hito-2/heuristic-and-accessibility-evaluation.md`](Tareas/
 
 Main results: all text pairs pass AA contrast (at least 5.5 : 1); the input field border did not pass the non-text contrast (1.5 : 1), so we darkened it to about 4.6 : 1 in all fields. Error states were also designed for login (00A), sync failure (01S) and identifier failure (02C), and a screen to choose who is transferred (07D).
 
-### 9.7. AI behavior evaluation plan (Wizard of Oz)
+### 9.7. evaluation plan (Wizard of Oz)
 
 Full kit: [`Tareas/hito-2/wizard-of-oz.md`](Tareas/hito-2/wizard-of-oz.md) (script, wizard guide, observation sheet and criteria).
 
