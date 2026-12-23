@@ -101,13 +101,13 @@ One sheet per participant (code: P__).
 
 | Question | Answer |
 |---|---|
-| What happens to the photo? (correct: it is discarded) | |
-| How sure is the app in T1? (words used) | |
-| Called a 91% match "certain"? (Y/N) | |
-| What would you tell the girl in T4? | |
-| Ease of use (1–5) | |
-| Trust in the result (1–5) | |
-| What would you change? | |
+| What happens to the photo? (correct: it is discarded) | It is scanned and not saved. Correct.|
+| How sure is the app in T1? (words used) |"High match" (91%) |
+| Called a 91% match "certain"? (Y/N) |N |
+| What would you tell the girl in T4? |"We do not have a person similar to the photo, but we can search manually if you give us some information" |
+| Ease of use (1–5) | 4|
+| Trust in the result (1–5) |4 |
+| What would you change? | 	Add more ways to verify.|
 
 ## 10. Success criteria (proposal)
 
