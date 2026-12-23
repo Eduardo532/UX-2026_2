@@ -547,41 +547,43 @@ This log records how generative AI was used in the project, what it produced and
 | 1 | Dec 2026 | Choose a color palette and typography for the Hi-Fi | A board in Figma comparing palettes, button usage and fonts, with a suggestion. | The team **selected the light-blue palette** and the **Atkinson Hyperlegible Next** typeface suggested. | Hi-Fi (section 7) |
 | 2 | Dec 2026 | Low-Fi design | Nothing: the **Low-Fi sketches were drawn by hand by the team**. | The team designed the three paper sketches and digitized them. | Paper sketches (section 6.1) |
 | 3 | Dec 2026 | Digital wireframes | Black-and-white wireframes built in Figma from the paper sketches and the Hi-Fi screens, with a title and a description each. | The team reviewed them, asked for corrections (for example, removing the "notify another shelter" action) and exported the images. | Wireframes (section 6.1) |
-| 4 | Dec 2026 | High-definition interfaces | Edits and new screens in Figma on top of the first Hi-Fi: a username and password log-in, online and offline versions of Home and registration, a transfer flow, and fixes to the reunification screens and counters. | The team defined every change, checked the result and exported #### Decisions per artifact (Milestone 2)
-
-At least three human decisions for each artifact. The team confirms who decided each one.
-
-| Artifact | # | AI suggestion | Team decision | Why |
-|---|---|---|---|---|
-| Wireframes | 1 | Build them from the Hi-Fi screens. | Accepted. | Both sets stay consistent. |
-| Wireframes | 2 | Replace "Notify the shelter" with "Go back". | Changed to "Go back". | The action did not fit the flow. |
-| Wireframes | 3 | Rebuild them after Milestone 2, with the same size as Hi-Fi, a title and a description. | Accepted. | They must show the new AI screens and the spacing. |
-| Hi-Fi screens | 1 | Align the "Reunited" screen with the numbers of "In contact". | Accepted. | The counters were inconsistent. |
-| Hi-Fi screens | 2 | Add a transfer flow between shelters (07A to 07C). | Accepted. | Shelters needed an action, not only a list. |
-| Hi-Fi screens | 3 | More space, scrolling accepted, one frame size, 48 px buttons. | Accepted. | The professor asked for more air. |
-| Hi-Fi screens | 4 | Move the facial identifier to its own optional step. | Accepted. | The first step stays short. |
-| Hi-Fi screens | 5 | Hide the shelter until verification; compare the verification answer in a field; keep tabs clean. | Accepted, taken from the peer evaluation. | Consistent with "no location before consent". |
-| Visual style | 1 | Calm blue palette. | Accepted (light-blue palette). | Calm tone under stress. |
-| Visual style | 2 | Atkinson Hyperlegible Next. | Accepted. | Designed for legibility. |
-| Visual style | 3 | Show states with text or icon, not only color. | Accepted. | Accessibility. |
-| Face recognition | 1 | Recognition by photo with an identifier instead of the image. | Accepted (professor's idea). | More ambitious than a form; respects privacy. |
-| Face recognition | 2 | Show "We do not store photos" before capture and on the result. | Accepted. | Trust and transparency. |
-| Face recognition | 3 | Exclude minors. | Accepted. | Minors are already protected. |
-| Face recognition | 4 | A match is only a possible match; a person verifies. | Accepted. | AI can fail. |
-| Face recognition | 5 | Keep manual search always available. | Decided by the team. | The form is the safety net. |
-| Error design and autonomy | 1 | Matrix with unreadable photo, false negative and false positive. | Accepted. | These failures can hurt most. |
-| Error design and autonomy | 2 | Never tell a family "the person is not here" after a failed match. | Accepted. | A false negative must not close the search. |
-| Error design and autonomy | 3 | Autonomy contract: does alone / does and notifies / asks permission / never does. | Accepted. | Based on cost and reversibility. |
-| Presentation and script | 1 | English, easy words, 10 to 15 minutes. | Accepted. | Course requirement. |
-| Presentation and script | 2 | A printable script, one block per slide. | Accepted. | Easier to present. |
-| Presentation and script | 3 | The name "ReunitApp". | Chosen by the team. | Short and clear. |
-
-the final images. | Hi-Fi (section 7) |
+| 4 | Dec 2026 | High-definition interfaces | Edits and new screens in Figma on top of the first Hi-Fi: a username and password log-in, online and offline versions of Home and registration, a transfer flow, and fixes to the reunification screens and counters. | The team defined every change, checked the result and exported the final images. | Hi-Fi (section 7) |
 | 5 | Dec 2026 | AI feature design (Milestone 2) | A proposal for photo search and an optional facial identifier, based on the professor's idea, with the "We do not store photos" message and screens 02A, 02B, 04A, 04B, 05C. | The team accepted the idea, decided that minors are excluded and that the photo is never stored. | Hi-Fi and wireframes (sections 6 and 7), section 9 |
 | 6 | Dec 2026 | Registration order and manual fallback | A proposal to move the facial identifier to its own optional step (step 2 of 3) and to add error screens 04C and 05D that lead to manual search. | The team asked for the review of the order and decided that manual search is always available. | 02A, 04C, 05D |
 | 7 | Dec 2026 | Spacing and uniform size | Re-spacing of all frames to 390 × 1100, 48 px buttons and rebuilt wireframes. | The team asked for the change after the professor's review. | All screens |
 | 8 | Dec 2026 | Human-AI documents | Drafts of the AI justification, autonomy contract, error matrix, Amershi self-audit, heuristic and accessibility review and the Wizard of Oz kit. | The team reviewed the drafts, defined the error costs and chose the contract proposal. | Section 9 and `Tareas/hito-2/` |
-| 9 | Dec 2026 | Review of a peer heuristic evaluation | A critique of the Group 2 report and the design changes taken from it (10 of 12 findings applied, 1 partly). | The team shared the report and asked to apply only the useful parts. | Hi-Fi, wireframes, section 9.6 |
+| 9 | Dec 2026 | Review of a peer heuristic evaluation | A critique of the Group 2 report and the design changes taken from it (11 of 12 findings applied, 1 adapted). | The team shared the report and asked to apply only the useful parts. | Hi-Fi, wireframes, section 9.6 |
+| 10 | Dec 2026 | Wizard of Oz pilot session | Claude acted as facilitator, wizard and observer: it showed the screens in the order of the kit and wrote the observation notes. | A team member was the participant (P1), answered the tasks and the final questions, and the team decided the changes in the findings table. | Section 9.7 and `Tareas/hito-2/wizard-of-oz.md` |
+
+#### Decisions per artifact (Milestone 2)
+
+At least three human decisions for each artifact. The last column names the team member who made each decision, and the team confirmed it.
+
+| Artifact | # | AI suggestion | Team decision | Why | Decided by |
+|---|---|---|---|---|---|
+| Wireframes | 1 | Build them from the Hi-Fi screens. | Accepted. | Both sets stay consistent. | José |
+| Wireframes | 2 | Replace "Notify the shelter" with "Go back". | Changed to "Go back". | The action did not fit the flow. | José |
+| Wireframes | 3 | Rebuild them after Milestone 2, with the same size as Hi-Fi, a title and a description. | Accepted. | They must show the new AI screens and the spacing. | Maximiliano |
+| Hi-Fi screens | 1 | Align the "Reunited" screen with the numbers of "In contact". | Accepted. | The counters were inconsistent. | Maximiliano |
+| Hi-Fi screens | 2 | Add a transfer flow between shelters (07A to 07C). | Accepted. | Shelters needed an action, not only a list. | Eduardo |
+| Hi-Fi screens | 3 | More space, scrolling accepted, one frame size, 48 px buttons. | Accepted. | The professor asked for more air. | Maximiliano |
+| Hi-Fi screens | 4 | Move the facial identifier to its own optional step. | Accepted. | The first step stays short. | Eduardo |
+| Hi-Fi screens | 5 | Hide the shelter until verification; compare the verification answer in a field; keep tabs clean. | Accepted, taken from the peer evaluation. | Consistent with "no location before consent". | José |
+| Visual style | 1 | Calm blue palette. | Accepted (light-blue palette). | Calm tone under stress. | Maximiliano |
+| Visual style | 2 | Atkinson Hyperlegible Next. | Accepted. | Designed for legibility. | Maximiliano |
+| Visual style | 3 | Show states with text or icon, not only color. | Accepted. | Accessibility. | José |
+| Face recognition | 1 | Recognition by photo with an identifier instead of the image. | Accepted (professor's idea). | More ambitious than a form; respects privacy. | Eduardo |
+| Face recognition | 2 | Show "We do not store photos" before capture and on the result. | Accepted. | Trust and transparency. | José |
+| Face recognition | 3 | Exclude minors. | Accepted. | Minors are already protected. | Eduardo |
+| Face recognition | 4 | A match is only a possible match; a person verifies. | Accepted. | AI can fail. | Eduardo |
+| Face recognition | 5 | Keep manual search always available. | Decided by the team. | The form is the safety net. | Eduardo |
+| Error design and autonomy | 1 | Matrix with unreadable photo, false negative and false positive. | Accepted. | These failures can hurt most. | José |
+| Error design and autonomy | 2 | Never tell a family "the person is not here" after a failed match. | Accepted. | A false negative must not close the search. | José |
+| Error design and autonomy | 3 | Autonomy contract: does alone / does and notifies / asks permission / never does. | Accepted. | Based on cost and reversibility. | Eduardo |
+| Presentation and script | 1 | English, easy words, 10 to 15 minutes. | Accepted. | Course requirement. | José |
+| Presentation and script | 2 | A printable script, one block per slide. | Accepted. | Easier to present. | Maximiliano |
+| Presentation and script | 3 | The name "ReunitApp". | Chosen by the team. | Short and clear. | Eduardo, Maximiliano, José |
+
 
 #### What the team did without AI
 - Readme redaction
@@ -607,10 +609,10 @@ The AI output was compared with the Figma file and with the repository before us
 |---|---|
 | **Professor:** take more risk, not only a tracking form; explore person recognition by image, storing an identifier instead of the photo. | Added **search by photo** and an **optional facial identifier at registration**. The photo is processed on the phone and discarded; only a numeric identifier is kept. Manual search stays available. |
 | **Professor:** complete the AI Usage Log with at least three decisions per artifact. | See [section 8.1](#81-ai-usage-log), "Decisions per artifact". |
-| **Professor:** give the screens more air and make the Figma link public. | All frames are 390 × 1100 with more spacing and 48 px buttons; scrolling is accepted. Link: `TODO(team)` public link. |
-| **Peer review (Group 2, heuristic evaluation, Workshop 5):** 12 usability problems. | 10 applied, 1 partly, 1 adapted. See [section 9.6](#96-heuristic-and-accessibility-evaluation). |
+| **Professor:** give the screens more air and make the Figma link public. | All frames are 390 × 1100 with more spacing and 48 px buttons; scrolling is accepted. Link: [Figma file, page "Avances"](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (set to public view). |
+| **Peer review (Group 2, heuristic evaluation, Workshop 5):** 12 usability problems. | 11 applied and 1 adapted. The biggest changes: the system compares the verification answer (P07), the shelter stays hidden until verification (P06), a readable privacy notice (P04), edit and remove for group members (P03) and a screen to choose who is transferred (P11). See [section 9.6](#96-heuristic-and-accessibility-evaluation). |
 
-`TODO(team)`: add feedback from classmates, assistants or in-class review that was already applied.
+Sources of feedback so far: the professor's Milestone 1 review (first three rows) and the Group 2 peer evaluation (Workshop 5, fourth row). Every row says what changed and where.
 
 ### 9.2. The AI feature
 
@@ -621,7 +623,13 @@ The AI output was compared with the Figma file and with the repository before us
 3. A match **never releases the shelter, contact or health data**. It only opens the accompanied verification, with consent from both parties.
 4. If the photo fails or nothing matches, the volunteer goes to **manual search** or completes the form.
 
-**Why AI, and why here.** Searching by form depends on typed data: names are misspelled, people do not carry documents, and children or older adults cannot always say their name. A photo needs no typed data, so the AI makes the search **more autonomous and faster** than filling a form. It improves the search stage of the journey, the slowest and most stressful one for families. `TODO(team)`: link this to the pain points of the personas (Camila, Elena, Mauricio) and the exact CJM stage.
+**Why AI, and why here.** Searching by form depends on typed data: names are misspelled, people do not carry documents, and children or older adults cannot always say their name. A photo needs no typed data, so the AI makes the search **more autonomous and faster** than filling a form. It improves the search stage of the journey, the slowest and most stressful one for families. It acts on the **"Searching for Family" stage** of the [Customer Journey Map](#34-customer-journey-map) (actions 4 to 6: asking if the family is here, flipping through notebooks and wall lists, weighing a trip to the next municipality), where the emotions are *desperate, frustrated, uncertain*. It answers three [personas](#32-ux-personas):
+
+| Persona | Pain point it answers | What the AI feature changes |
+|---|---|---|
+| **Mauricio Tapia**, evacuated father | He cannot find his wife and son in paper records and wall lists, and does not know if he should go to the next municipality. | A photo search can tell the volunteer "possible match" in seconds, even if the name is misspelled or unknown. |
+| **Camila Soto**, shelter volunteer | The line is huge and finding someone in paper records is slow; public lists expose private data. | The volunteer takes one photo instead of typing and reading lists, and sees only a possible match, never a list of names. |
+| **Elena Castro**, concerned mother | Fear that sensitive family data is compromised. | The photo is discarded, only a numeric identifier is kept, and no location is released before verification. |
 
 **Privacy by design.** The message "We do not store photos" appears on every photo screen; a consent checkbox comes before the camera; the identifier cannot rebuild a face and can be deleted; minors are excluded; a person verifies every match.
 
@@ -649,12 +657,12 @@ High-cost errors (E2, E3) never end in a dead end or a final statement: they alw
 
 ### 9.5. Human-AI guidelines self-audit (Amershi et al.)
 
-Self-assessment of the AI feature and the screens it affects. `TODO(team)`: review each judgment.
+Self-assessment of the AI feature and the screens it affects. The team checked each rating against the Hi-Fi screens (02A, 02B, 04, 04A, 04B, 05C, 05D, 05A) and lowered guideline 2 to Partial, because a confidence number alone does not say how well the system works.
 
 | # | Guideline | Rating | Evidence |
 |---|---|---|---|
 | 1 | Make clear what the system can do | Meets | 04A and 02A explain that a photo is used to find a person and what is kept. |
-| 2 | Make clear how well it can do it | Meets | 05C shows "High · 91%" and calls it a "possible match". |
+| 2 | Make clear how well it can do it | Partial | 05C shows "High · 91%" and calls it a "possible match", but it does not say how often the system fails or what 91% means. |
 | 3 | Time services based on context | Meets | The photo is offered only in search and registration, started by the volunteer. |
 | 4 | Show contextually relevant information | Meets | The result shows only the status; the shelter and sensitive data are protected. |
 | 5 | Match relevant social norms | Partial | Simple language and no photos of minors; not tested with real volunteers. |
@@ -672,7 +680,7 @@ Self-assessment of the AI feature and the screens it affects. `TODO(team)`: revi
 | 17 | Provide global controls | Partial | The identifier can be deleted per person; no shelter-wide switch. |
 | 18 | Notify users about changes | Not applicable | No versions in the prototype. |
 
-**Summary:** 9 meets, 6 partial, 3 not applicable. To improve: bias testing (6), explain the match (11), feedback options (15), global switch (17).
+**Summary:** 8 meets, 7 partial, 3 not applicable. To improve: a short note that the match can be wrong and what the percentage means (2), bias testing (6), explain the match (11), feedback options (15), global switch (17).
 
 ### 9.6. Heuristic and accessibility evaluation
 
@@ -684,7 +692,7 @@ Main results: all text pairs pass AA contrast (at least 5.5 : 1); the input fiel
 
 Full kit: [`Tareas/hito-2/wizard-of-oz.md`](Tareas/hito-2/wizard-of-oz.md) (script, wizard guide, observation sheet and criteria).
 
-The Figma prototype looks real; a team member (the "wizard") decides in secret which result screen appears, and the participants learn at the end that the AI was simulated. Five to eight people play a shelter volunteer and do tasks: find a person by photo, find a person with the form (control), an unreadable photo, a false negative, a false positive, and a safe registration. We measure time (photo vs. form), task success, whether people understand that the photo is discarded, whether they trust a 91% match at the right level, and whether they recover with manual search. `TODO(team)`: add the results after the sessions.
+The Figma prototype looks real; a team member (the "wizard") decides in secret which result screen appears, and the participants learn at the end that the AI was simulated. Five to eight people play a shelter volunteer and do tasks: find a person by photo, find a person with the form (control), an unreadable photo, a false negative, a false positive, and a safe registration. We measure time (photo vs. form), task success, whether people understand that the photo is discarded, whether they trust a 91% match at the right level, and whether they recover with manual search. **Results of the pilot session (Tuesday 22 December 2026, 3 participant, José as observer Maximiliano as Facilitator and Diego as a wizard).** P1, a team member who already knew the design, finished 7 of 7 tasks without help, rated ease of use 4/5 and trust in the result 4/5, said the photo is not stored, and in the three failure tasks reached a human or manual step. The session showed six findings, mainly: the consent checkbox comes pre-checked (it must start unchecked), there is no screen for a failed verification, the match is called "high match" instead of "possible match", and after a failed check the volunteer still confirmed that a match exists. They are listed in [section 11 of the kit](Tareas/hito-2/wizard-of-oz.md). With one participant who knows the product, these results find problems; they do not prove the criteria. The next step is to repeat the sessions with other people and a stopwatch.
 
 ---
 

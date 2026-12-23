@@ -2,7 +2,7 @@
 
 This kit lets the team test the **AI face-search feature** with people, without building the real recognition. The prototype is the Figma file; a team member (the **wizard**) chooses in secret which result screen appears.
 
-🔗 Prototype: [Figma file](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (page "Avances"). `TODO(team)`: use the public link.
+🔗 Prototype: [Figma file](https://www.figma.com/design/7Jm1Hk6xlb6FehZHiCHFPu/UX?node-id=40-538) (page "Avances", public view link).
 
 ---
 
@@ -23,9 +23,9 @@ Participants are told at the start that "this is a design test of an app", and a
 
 | Role | Does | Who |
 |---|---|---|
-| Facilitator | Reads the script, asks the questions, keeps time. | `TODO(team)` |
-| Wizard | Chooses the result screen. Stays out of the participant's sight. | `TODO(team)` |
-| Observer | Fills the observation sheet. | `TODO(team)` |
+| Facilitator | Reads the script, asks the questions, keeps time. | Maximilaino|
+| Wizard | Chooses the result screen. Stays out of the participant's sight. | Eduardo |
+| Observer | Fills the observation sheet. | josé|
 
 ## 4. Participants and ethics
 
@@ -33,7 +33,7 @@ Participants are told at the start that "this is a design test of an app", and a
 - Written or spoken consent before starting; they can stop at any time.
 - **No real photos of vulnerable people.** The "person to find" is a teammate who agreed, or a made-up face.
 - Nothing is recorded or stored without consent. Notes use a code (P1, P2...), not names.
-- `TODO(team)`: plan dates and place.
+- **Session 1 (pilot):** Tuesday 22 December 2026, 20:15 to 20:28, by chat. Further sessions with other people are future work.
 
 ## 5. Materials
 
@@ -125,15 +125,29 @@ One sheet per participant (code: P__).
 
 ## 11. Results
 
-`TODO(team)`: fill after the sessions.
+**Session 1 (pilot), Tuesday 22 December 2026, about 13 minutes, by chat.** One participant (P1), a team member who knows the design. Claude acted as facilitator, wizard and observer, and showed the Hi-Fi screens as images. Because this is one person who already knows the product, **the results point out problems; they do not prove that the criteria are met.** Times measured by chat are not valid, so Q1 was not measured.
 
 | Question | Result | Met? | Design change |
 |---|---|---|---|
-| Q1 | | | |
-| Q2 | | | |
-| Q3 | | | |
-| Q4 | | | |
-| Q5 (safe registration) | | | |
+| Q1 Faster | Not measured (chat timing is not valid). | Not tested | Measure with a stopwatch in a face-to-face session. |
+| Q2 Photo understood | In T1 P1 said the photo was scanned and not stored. | Yes (1 of 1) | None. |
+| Q3 Right trust | P1 did not call the 91% match "certain" and chose to verify, but he said "high match" and never "possible match". | Partly | In 05C, repeat "possible match" in the title and add "It can be wrong. A person verifies." |
+| Q4 Recovery | T3: offered another photo or manual search. T4: offered manual search. T5: started the verification. All three reached a human or manual step, without help. | Yes (1 of 1), with caveats | See findings 3 and 4. |
+| Q5 Safe registration (T6) | P1 expected that entering the age would mark the child as a minor with protected data, which is what screen 02 shows. We did not reach "Finalizar registro". | Yes, in the screen | None. |
+| Task completion | 7 of 7 tasks done without help. | Yes | None. |
+| Satisfaction | Ease of use 4 of 5. Trust in the photo result 4 of 5. | Yes (average 4) | None. |
+| Transfer (T7) | P1 chose the shelter by "closest or least occupied". Screen 07A shows occupancy and distance, so the information was there. | Yes | None. |
+
+### 11.1. Findings and design changes
+
+| # | What we saw | Change decided | State in Figma |
+|---|---|---|---|
+| 1 | In 04A (and 02A) the consent checkbox comes **already checked**. P1 asked the relative for consent aloud but never touched the box. | The box starts **unchecked** and the "Take photo" button stays disabled until it is checked. | Pending |
+| 2 | In T5 the verification answer was wrong and **no screen exists** for that case; the wizard had to improvise "The answer does not match". | Design a "Verification failed" screen: no data shared, "Not the person", and "Try again" (one retry) or "Ask a coordinator". | Pending |
+| 3 | In T5 P1 told the man that "there is a person who matches" after the failed verification, which confirms that a record exists. | A note in 06 and in the volunteer guide: after a failed check, share nothing, not even that there is a match. | Pending |
+| 4 | In T4 P1 said "we do not have a similar person" and did not say that this does not mean the person is absent. | In 05D, make the sentence "This does not mean the person is not in a shelter" bigger and put it before the buttons. | Pending |
+| 5 | P1 asked for **more ways to verify** (the app has one question). | Future work: a second question or a check by the shelter coordinator. | Future work |
+| 6 | P1 had to ask to see the search screen again (the test was run with images). | None. It is a limit of this pilot. | None |
 
 ## 12. Limits
 

@@ -4,7 +4,7 @@
 **Method:** expert review with Nielsen's 10 usability heuristics, and a WCAG 2.2 level AA check. Contrast ratios were **calculated** from the colors of the Figma design. Text sizes and component sizes were read from the Figma file.
 **Severity scale (Nielsen):** 0 = not a problem · 1 = cosmetic · 2 = minor · 3 = major · 4 = catastrophe.
 
-> Limits of this review: it was done on the design, not on a running app, and by the team (with AI help). It is not a test with users. The Wizard of Oz sessions ([wizard-of-oz.md](wizard-of-oz.md)) will confirm or correct these findings. `TODO(team)`: check the contrast with a plugin (for example Stark) and test the real app with a screen reader.
+> Limits of this review: it was done on the design, not on a running app, and by the team (with AI help). It is not a test with users. The Wizard of Oz sessions ([wizard-of-oz.md](wizard-of-oz.md)) will confirm or correct these findings. Not done yet, and listed as future work: checking the contrast with a plugin (for example Stark) and testing a real app with a screen reader.
 
 ---
 
@@ -58,7 +58,7 @@
 | A5 | 2.5.8 Target size (24 px) and good practice 44 px | Mostly pass | Buttons are 48 px high. Checkboxes and radios are drawn at 22 px: make the whole row tappable. |
 | A6 | 3.3.2 Labels or instructions | Pass | Every field has a visible label; the placeholder is only an example. |
 | A7 | 3.3.1 / 3.3.3 Error identification and suggestion | Partial | Photo errors (04C, 05D), wrong password (00A), sync failure (01S) and identifier failure (02C) are designed. |
-| A8 | 1.3.1 / 4.1.2 Structure, names and roles for screen readers | Not evaluated | Figma does not carry them. `TODO(team)`: add a note for each screen with reading order and labels, for example "Search by photo, button". |
+| A8 | 1.3.1 / 4.1.2 Structure, names and roles for screen readers | Not evaluated | Figma does not carry them. For the AI screens we wrote the reading order and labels in section 2.4 below; the other screens stay as future work. |
 | A9 | 1.4.12 Text spacing | Not tested | To test in the real app. |
 | A10 | 3.1.1 Language of the page | Pass | Interface in Spanish. Set the language in the app. |
 | A11 | Legibility of the typeface | Pass | Atkinson Hyperlegible Next, designed for low vision. |
@@ -72,6 +72,20 @@
 - The product was designed with accessibility in mind (strong text contrast, a legible typeface, states not based only on color, large buttons). The most important correction is the **border of the input fields**.
 
 ---
+
+### 2.4 Screen-reader notes for the AI screens
+
+Reading order and label for each element, so the developers can build the accessibility names.
+
+| Screen | Reading order and labels |
+|---|---|
+| 02A Facial identifier (optional) | 1. Heading "Step 2 of 3, facial identifier (optional)". 2. Notice "We do not store photos". 3. Button "Take a face photo". 4. Checkbox "The person accepts that a facial identifier is created". 5. Button "Create identifier". 6. Button "Skip for now". |
+| 02B Identifier created | 1. Heading "Identifier created". 2. Status "Original photo discarded". 3. Button "Continue with the registration". 4. Button "Delete identifier". |
+| 04 Search person | 1. Heading "Search person". 2. Notice "Private search". 3. Fields name, approximate age, sex. 4. Segmented control "This shelter / All shelters". 5. Button "Search". 6. Button "Search by photo". 7. List "Recent searches". 8. Link "Clear search history". |
+| 04A Search by photo | 1. Notice "We do not store photos". 2. Camera area "Frame the person's face". 3. Checkbox "The person accepts the use of the photo". 4. Button "Take photo". 5. Button "Choose from gallery". |
+| 04B Analyzing photo | Live region: "Analyzing the photo, 68 percent" and each step announced when done. Button "Cancel". |
+| 05C Result | 1. Heading "Possible match". 2. "Confidence level: high, 91 percent". 3. "Shelter: protected until verification". 4. Status "Photo discarded". 5. Button "Start verification". 6. Button "Not the person". |
+| 05D No match | 1. Heading "No match by photo". 2. "This does not mean the person is not in a shelter". 3. Button "Search manually". 4. Button "Try another photo". |
 
 ## 3. Corrections to apply (priority order)
 
@@ -87,7 +101,7 @@
 | 8 | Voice or vibration guidance when taking a photo. | A13 |
 | 9 | Test the wording of "identificador". | H2 |
 
-`TODO(team)`: mark here which corrections were applied before the delivery and which stay as future work.
+Corrections 1 and 2 are done. Corrections 3 to 9 stay as future work: they do not block the Milestone 2 prototype, and several need testing with users first (the Wizard of Oz sessions).
 
 ---
 
@@ -117,7 +131,7 @@ Another group reviewed the interfaces of the repository (the Milestone 1 screens
 **Strong points**
 
 - The problems are concrete, tied to a screen and a heuristic, with severity, frequency and a top 5 with solutions.
-- Most findings were real (10 of 12 changed the design) and they found problems we had not seen, especially P07, P06 and P04.
+- Most findings were real (all 12 changed the design, one of them adapted) and they found problems we had not seen, especially P07, P06 and P04.
 - The metrics are linked to the product risk: a registration only counts as successful if it is also safe.
 
 **Weak points**
