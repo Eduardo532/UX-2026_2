@@ -474,7 +474,7 @@ The Hi-Fi screens were designed in Figma and exported as images (all 390 × 1100
 
 #### Navigation flow
 
-The diagram shows 29 screens and how they connect. Dashed lines and amber cards are errors or alternative states; gray cards are the offline variants. After the Wizard of Oz pilot we added three screens that are not drawn in the diagram yet: **05E** (Verification failed, reached from 05A after a wrong answer) and the **consent accepted** states of 04A and 02A (clicking the checkbox in the prototype enables the photo buttons). The Figma file now has 32 screens.
+The diagram shows 32 screens and how they connect. Dashed lines and amber cards are errors or alternative states; gray cards are the offline variants. After the Wizard of Oz pilot we added three screens that are not drawn in the diagram yet: **05E** (Verification failed, reached from 05A after a wrong answer) and the **consent accepted** states of 04A and 02A (clicking the checkbox in the prototype enables the photo buttons). The Figma file now has 32 screens.
 
 <a href="Tareas/hito-2/flujo-de-navegacion.png"><img src="Tareas/hito-2/flujo-de-navegacion.png" alt="Navigation flow of the 29 screens" width="900"></a>
 
